@@ -1,0 +1,2560 @@
+{
+ "cim": "ŐRLÉS",
+ "alcim": "helicopter crash → coffee grinder · 13 s · 16:9 · working title",
+ "frissitve": "2026-12-18",
+ "lepesek": [
+  {
+   "n": 1,
+   "nev": "Installing Blender, connection",
+   "all": "kesz",
+   "megj": "4.5.17 LTS, native Apple Silicon, runs headless (-b)",
+   "ido_p": 8,
+   "usd": 0.0
+  },
+  {
+   "n": 2,
+   "nev": "Simple test render",
+   "all": "kesz",
+   "megj": "cube + orbiting camera, 48 frames, 1280×720 mp4",
+   "ido_p": 2,
+   "usd": 0.0
+  },
+  {
+   "n": 3,
+   "nev": "Story, dramaturgy, timing",
+   "all": "kesz",
+   "megj": "see the Plan tab",
+   "ido_p": 3,
+   "usd": 0.0
+  },
+  {
+   "n": 4,
+   "nev": "Shot plan (4 shots) + transition sheets",
+   "all": "kesz",
+   "megj": "per film-director-editor M1/M3",
+   "ido_p": 4,
+   "usd": 0.0
+  },
+  {
+   "n": 5,
+   "nev": "Storyboard (Blender grey mockup)",
+   "all": "kesz",
+   "megj": "12 frames, Storyboard tab",
+   "ido_p": 18,
+   "usd": 0.0
+  },
+  {
+   "n": 6,
+   "nev": "Sound plan + timing",
+   "all": "kesz",
+   "megj": "sound-designer static check: 9 OK, 0 errors; nothing generated yet",
+   "ido_p": 3,
+   "usd": 0.0
+  },
+  {
+   "n": 7,
+   "nev": "Previz Quality Gate",
+   "all": "kesz",
+   "megj": "Claude ran it (GATE_REPORT.md), Endre approved: PASSED, no critical errors",
+   "ido_p": 1,
+   "usd": 0.0
+  },
+  {
+   "n": 8,
+   "nev": "Helicopter previz (Blender): summary, sub-steps below",
+   "all": "kesz",
+   "megj": "the sub-steps: 8.1–8.6",
+   "ido_p": 0,
+   "usd": 0.0
+  },
+  {
+   "n": "8.1",
+   "nev": "Previz scene: city, sky, sun, a multi-part helicopter, a slim mannequin of the woman",
+   "all": "kesz",
+   "ido_p": 4,
+   "megj": "Blender 4.5, reused from the storyboard models",
+   "usd": 0.0
+  },
+  {
+   "n": "8.2",
+   "nev": "Motion: hover, tilt, horizontal spin, tumble only at the very end",
+   "all": "kesz",
+   "ido_p": 3,
+   "megj": "a single function drives both the storyboard and the previz",
+   "usd": 0.0
+  },
+  {
+   "n": "8.3",
+   "nev": "Camera: S0 handheld whip-up, S1/S2 delayed follow, shake, 28/50 mm",
+   "all": "kesz",
+   "ido_p": 3,
+   "megj": "",
+   "usd": 0.0
+  },
+  {
+   "n": "8.4",
+   "nev": "Heavy smoke from the helicopter (from 0.8 s, intensifying)",
+   "all": "kesz",
+   "ido_p": 14,
+   "megj": "three iterations: too weak → too big → now a dark smoke plume; size scaled to distance",
+   "usd": 0.0
+  },
+  {
+   "n": "8.5",
+   "nev": "Render without outlines + per-frame data (JSON)",
+   "all": "kesz",
+   "ido_p": 4,
+   "megj": "S0 3 s, S1 3.5 s, S2 5.5 s, 1280×720, 24 fps",
+   "usd": 0.0
+  },
+  {
+   "n": "8.6",
+   "nev": "Previz animatic assembly + DaVinci timeline (driven by Claude)",
+   "all": "kesz",
+   "ido_p": 8,
+   "megj": "13 s, V1 + 12 audio tracks, saved; the fresh previz (with smoke) is the ORLES_previz_v5 timeline",
+   "usd": 0.0
+  },
+  {
+   "n": 9,
+   "nev": "Key frames / elements (helicopter, building, coffee start frames)",
+   "all": "kesz",
+   "megj": "final: cinematic base images + 15 key frames; the helicopter aligned with the character sheet and the previz poses (3 rounds), checked side by side; more key frames still needed for S2",
+   "ido_p": 64,
+   "usd": 8.59
+  },
+  {
+   "n": 10,
+   "nev": "Video generation: S1, S2 Kling O3 edit; S3, S4 Kling 3.0 Pro i2v",
+   "all": "kesz",
+   "megj": "S0, S1 (2×), S3, S4 video; S2 discarded (720p); cutting: see the Time log",
+   "usd": 4.92,
+   "ido_p": 25
+  },
+  {
+   "n": 11,
+   "nev": "Sound generation (ElevenLabs), one file per layer + mix + measurement",
+   "all": "kesz",
+   "megj": "10 layers generated (5 redone), timing measured: the grinder enters exactly on the 8.00 s frame; final setup in DaVinci · ElevenLabs: estimated ~1415 credits, prorated price of the plan ($22 × 1.27 ÷ 355,580 credits)",
+   "ido_p": 12,
+   "usd": 0.111
+  },
+  {
+   "n": 12,
+   "nev": "Automatic check (OpenCV curves against the previz)",
+   "all": "kesz",
+   "megj": "",
+   "usd": 0.0
+  },
+  {
+   "n": 13,
+   "nev": "DaVinci: animatic + sounds on separate tracks (FCPXML ready), then the edit",
+   "all": "kesz",
+   "megj": "The DaVinci project (ORLES_minifilm) is ready: the ORLES_hang_v4 timeline imported with the previz animatic and 12 separate audio tracks, saved; the edit follows with the generated clips",
+   "ido_p": 3,
+   "usd": 0.0
+  },
+  {
+   "n": "+",
+   "nev": "Build the tracking page (Process, Idea, Plan, Storyboard, Sound, Cost)",
+   "all": "kesz",
+   "megj": "continuously maintained",
+   "ido_p": 5,
+   "usd": 0.0
+  }
+ ],
+ "dontesek": [
+  "16:9 landscape, 24 fps, 12.0 s total",
+  "The helicopter takes 0–8 s (2 shots), the two coffee shots 8–12 s",
+  "Storyboard: Blender grey mockup; the helicopter is made in previz, not on fal.ai",
+  "Final helicopter shots: Kling O3 video-to-video edit; coffee shots: Kling 3.0 Pro image-to-video",
+  "Sound: ElevenLabs (Endre's budget), everything else fal.ai",
+  "Cutting and editing in DaVinci, as in KARANTÉN (FCPXML)",
+  "Nothing paid was started in this round",
+  "In DaVinci the sounds go on separate tracks: the sound-layer files (R1–R10) on their own audio tracks with the planned timing, so that Endre can adjust volume and timing per track (not one mixed-down file)",
+  "Cost plan accepted: target about $4, upper limit $6 (incl. VAT); at the limit I stop and ask",
+  "Sound plan reviewed and good; the final sound setup happens in the previz when the sounds are assembled",
+  "The helicopter look (daytime, white-orange news helicopter, glass tower, cold light) accepted with the plan"
+ ],
+ "nyitott": [
+  "Title: ŐRLÉS is only a working title, can be changed any time"
+ ],
+ "naplo": [
+  {
+   "d": "2026-12-18",
+   "cim": "Blender done, connection and test render",
+   "szoveg": "brew installed an Intel build, so I replaced it with the native arm64 4.5.17 LTS. Headless running works (no window, exits after the run). Test: accelerating cube + orbiting camera, 48 frames, 1280×720 mp4 (about 25 s). Cost: $0."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "The idea recorded, decisions",
+   "szoveg": "Endre's idea: the helicopter loses its balance, spins in, falls toward the camera and almost smashes into the building; the sound turns into a coffee grinder, the picture cuts to the grinder's beans, then to coffee flowing from the coffee machine. 12 s, 16:9. See Decisions (Process tab, bottom)."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "Shot plan and storyboard done (awaiting approval)",
+   "szoveg": "Based on film-director-editor skill M1 (smash cut, match cut, rhythm), M3 (space plan, motion state, transition sheets) and the limits of AI video. 4 shots: 3.0 + 5.0 + 1.5 + 2.5 s. The shortest shot is 1.5 s (≥0.8). The mockup frames of the helicopter shots come from Blender, from the planned motion function (the same one will drive the previz key frames)."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "Sound plan done (awaiting approval)",
+   "szoveg": "Per the sound-designer skill: 5 palette elements, 1 motif (accelerating rotation: rotor → grinder), 10 layers, 3 frames of silence at the cut (7.88–8.00), then the grinder enters exactly on frame 192. Static check: 9 OK, 0 errors. Generation not started; estimate: ~740 ElevenLabs credits (about $0.06 incl. VAT)."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "Sounds on separate tracks in DaVinci",
+   "szoveg": "Endre's request: sounds should be on tracks in DaVinci so they are easy to adjust. I saved the sound-layer files (R1–R10) layer by layer, and in the FCPXML each goes on its own audio track with the planned timing and dB level; the mix (mix.wav) is only a check preview. Added to steps 11 and 13."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "S3→S4: cut in the middle of grinding, no stop",
+   "szoveg": "Endre's correction: in S3 there is no time for the grinder to stop, and it is not needed. The shot cuts in the middle of grinding. I rewrote the transition sheet, the S3 end state and the sound plan: the grinder (R7, R8) is cut abruptly at 9.5 s, with no decay and no silence, and the pump (R9) enters at the same point. The static sound check was rerun."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "S2: horizontal, tilted spin-in; extreme close-up at the end",
+   "szoveg": "Endre's correction: the helicopter does not somersault, it spins in horizontally, tilted; tipping nose-down comes only at the very end (last ~0.8 s). On the last frame the fuselage fills the frame from an extreme close distance. I rewrote the motion function (makett_lib.py) and the shot plan; re-rendering the images and the previz waits for Blender (at Endre's request I am not running it for now)."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "New storyboard: detailed mockup, outlines, numbered markers",
+   "szoveg": "I rebuilt the mockup from several parts (helicopter: glass nose, orange belly, skids, tail rotor; tower: floor bands, dividers, portal, roof housing; street: tree, lamp, cars, pedestrians), with black outlines (Freestyle). The coffee images are more detailed too. Every image has numbered markers and a description: foreground, midground, background, light, motion, camera, sound. In S1 the helicopter is slightly closer; in the final S2 image the machine is about 6 m from the camera."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "Cost plan and sound accepted",
+   "szoveg": "Endre accepted the cost plan: target about $4, maximum $6 incl. VAT. The planned amount is $3.03, with a regeneration reserve $4.22: slightly above the target, so for the helicopter shots I can try Standard O3 first ($0.126/s) and generate only the proven image on Pro. The sound plan is fine; the final sound setup happens in the previz when we assemble."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "S3 and S4 reworked, Idea tab",
+   "szoveg": "Endre's feedback: S1 and S2 are completely fine. S3: not the grinder but the almost full bean hopper from outside, with tiny vibrations, plastic scratches and wear marks; the rest we imagine. S4: the camera at the cup-rim line, with a long telephoto, extreme close-up (we do not see inside). I rebuilt the two scenes (transparent plastic hopper, beans, scratches, vibration marks; a horizontal, rim-level cup image) and the plans: shot description, transition sheet (shaking → vibration as a formal rhyme), sound prompt (R7, R8). The page's new Idea tab also holds the original idea."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "S3 even closer, S4 approved",
+   "szoveg": "Endre: S3 should be even closer, S4 is fine. S3 now shows the right edge of the bean hopper and the beans from an extreme close distance (about an 80 mm look), with darker brown beans; the hopper rim, scratches and wear marks are still recognizable. S4 is unchanged."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "Sound generated, timing measured, DaVinci package ready",
+   "szoveg": "After Endre's approval the 10 sound layers were generated (ElevenLabs). After measuring, 5 layers had to be regenerated: the pump (R9) was only a moment of noise, the trickle (R10) and the falling approach (R5) went quiet, the whine (R4) weakened at the end. I reversed the fall, and raised the other two with envelope correction. Timing measured: the grinder enters exactly on the 8.00 s (192nd) frame, with 3 frames of digital silence before; the grinder cuts mid-grind at 9.5 s, followed at once by pump and trickle. The DaVinci package (Downloads/Helikopter-minifilm/DaVinci): an animatic from storyboard images with exact timing, the 10 layers in separate 12 s WAVs, on separate tracks in the FCPXML, plus a preview with picture and sound. Cost: about $0.10 (incl. VAT, credit usage estimated)."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "Sound v2: real helicopter bases",
+   "szoveg": "Endre says the generated helicopter sound is not scary and realistic enough, and asked for a ready-made crash base if there is one. I found no freely usable crash recording (see the Sound Library part of the Sound tab). Bases found: Mixkit (13 helicopter recordings) and OpenGameArt (2, CC0). In the v2 mix the real recordings are the base (rotor, approach, riser), with the generated layers built on top. The timing is unchanged: the grinder enters at 8.00 s, the silence is 7.88–8.00. v1 and v2 can be listened to side by side, and both have a separate-track DaVinci package. Cost: free (no new generation)."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "New opening image (HOOK): +1 s, the film is 13 s",
+   "szoveg": "Endre: the opening image should be a street scene: someone filming/photographing an attractive young woman (his girlfriend), and at the end of the first second the video whips up to the helicopter. This is just one extra second at the start, so every time shifts by +1 s. New S0 shot: the woman stands in the photo pose shown in Endre's reference image (weight on one leg, the other leg stretched out, hip pushed out, one hand on the hip, the other loose, head slightly tilted), a fast whip-up at 0.4 s, and at the end the helicopter in the centre of the frame (this is the opening image of S1). Three images with markers were added to the storyboard; the sound starts with street noise. New cost for the opening: Kling O3 edit 3 s (the minimum), the woman's nano-banana image: about +$0.70 incl. VAT."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "Sound v3/v4: real coffee sounds, continuous transition, escalation",
+   "szoveg": "Per Endre's feedback: the coffee machine and the grinder are now real recordings (Bigsoundbank CC0, Mixkit); the grinder fades in from 8.2 s into the helicopter's rotor noise, and the helicopter decays under it after the cut: −14.3 dB before the cut, −14.5 dB after (the same loudness). The helicopter grows ominously loud, with ever worse noises (engine noise, alarm); at the very beginning the street noise dominates. New 13 s sound mix (v4) and DaVinci package."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "Previz gate OK, step 8 done, DaVinci timeline built",
+   "szoveg": "Endre approved the Previz Quality Gate. The helicopter previz (S0 HOOK, S1, S2) was re-rendered without outlines, and the 13 s animatic (previz + S3/S4 storyboard) came together with the v4 sound. In DaVinci Resolve a new project (ORLES_minifilm) was created and the timeline imported: V1 + 12 audio tracks, 13 s, saved."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "S0: slim woman in a body-hugging dress; the woman does not return",
+   "szoveg": "Endre approved that the woman does not return after the HOOK (an open question, intentional). Because of the HOOK the woman should wear a tight dress, be slim, about 28 years old, attractive and good-looking. I replaced the S0 previz mannequin with a slimmer, body-hugging one and re-rendered S0. The key-frame prompt gets this description."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "Previz tab, Generation tab, sub-steps, smoke",
+   "szoveg": "At Endre's request the page follows the previz build (a DaVinci screenshot and the finished previz video on the Previz tab), the sub-steps over time (8.1–8.6) and the generations (Generation tab: start/end image, model, length, cost, actual time). A strong, dark smoke comes out of the helicopter from 0.8 s, intensifying; the previz and the storyboard stills were re-rendered. In DaVinci the ORLES_previz_v5 timeline holds the fresh previz."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "S0: the woman in a photo pose",
+   "szoveg": "Endre's request: the woman should stand in a typical photo pose in the opening image (the posing of today's twenty-somethings: «look how pretty I am in this square»). In the previz mannequin one hand reaches into her hair and the other is on her hip; S0 was re-rendered, the S0 images and descriptions in the storyboard updated."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "S0: the pose is a reference chosen from Pinterest (not her face)",
+   "szoveg": "Endre chose none of the five images from the Pinterest search, and saved his own reference image instead. This became the S0 pose: facing the camera, weight on one leg, the other leg stretched out, hip pushed out, one hand on the hip, the other loose, head tilted. The woman in the film is not this person: only the pose is the model, the face, hair and look are different. I added the reference image to the Previz tab. The previz mannequin and the S0 storyboard images were aligned to it."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "Base images generated (5 images, ≈$0.25, 62 s)",
+   "szoveg": "From the first frames of the previz with nano-banana/edit. Good: S3 (grinder), S4 (coffee); partly good: S0 (the woman goes in the right direction, but the pose and the background are not there yet); redo: S1 and S2 (two helicopters ended up in the image, the composition drifted). The S1/S2 regeneration would come out of the retry budget (+$0.10)."
+  },
+  {
+   "d": "2026-12-18",
+   "cim": "Base images round 2: cinematic style",
+   "szoveg": "Endre noticed that the generated images stayed in the simplicity of the Blender mockup. Cause: the prompt asked to preserve the composition, so the model kept the simple scene as well. Solution: the previz is only a layout sketch (camera, frame, subject position, pose), and the model redraws the rest with rich, real detail, a cinematic bluish tone, 35 mm grain, depth of field, fog and halation. Result: S3, S4 very good; S0, S1 good; S2 partly (below, smoke also comes from a building). Cost: +$0.25; on the tracking page the Base images tab shows round 1 and round 2 side by side."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Base images final (cinematic style approved)",
+   "szoveg": "Endre: «that's it, now the base images and the style are good, keep this, let's carry this through». S2 regenerated (the smoke comes only from the helicopter, the machine closer), S3 brought to the planned close-up by cropping, per Endre's idea (coffee beans + the right edge of the hopper). Final set: S0, S1, S2 (round 3), S3 (cropped), S4. The style stays in later generations as well."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "S1 video test (error: started without key frames)",
+   "szoveg": "I started the S1 Kling O3 Standard test before the start, middle and end images were ready. Endre noticed. Result ($0.56, 111 s): the motion follows the previz and the style is cinematic, but the tree stayed a green ball, the helicopter is dark/red, there is no smoke, and it is only 720p. Lesson and new order: 1. start/middle/end key frames for every shot (cinematic style, upscaled to 1080p), 2. 1080p previz, 3. only then video generation, with approval."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Key frames ready (15, 1080p)",
+   "szoveg": "At Endre's request (and after my mistake), start, middle and end key frames were made for every shot: S0 3, S1 4, S2 4, S3 2, S4 2. The previz frame gave the layout, the approved cinematic base image gave the style. 5 images were regenerated (S1 smoke ball → long smoke trail, S2 rotor rings, S0 helicopter colour), and the S2 end image by an extreme close-up crop. All upscaled to 1920×1080. Cost ≈$0.77 incl. VAT. Video generation only with approval, shot by shot."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Key frames aligned with the previz poses",
+   "szoveg": "Endre: the helicopter's pose, size, the dynamics of the spin-in and the smoke must be as planned in the previz; every image has to be checked. The mistake: the style reference pushed its composition through (S2_a/b/c were the same). Fix: without a style reference, with the previz frame and the helicopter character sheet, stating the situation in text; after 3 rounds all match. The Key frames tab holds only the finals, next to the previz. Cost ≈$0.87."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Helicopter character sheet v2 (awaiting approval)",
+   "szoveg": "Endre: the helicopter should be more elaborate in the cinematic image, not in Blender; the character sheet should have its tail; he approves only the character sheet first. I restored the stopped Blender change (the previz model is unchanged). The new sheet shows the full tail and more detail in three views; it went to the Base images tab. Fixing the smoke (real smoke on the key frames) comes after the approval."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Helicopter character sheet v3: six real images (awaiting approval)",
+   "szoveg": "Endre: a much better, real, detailed helicopter is needed, six separate images that do not overlap, the colours may stay; the sheet goes to the bottom of the Base images tab. Six separate views of a real, living helicopter were made (front, side, rear, from below, cabin detail, rotor-head detail), in a grid with gaps; at the bottom of the Base images tab. After approval the helicopter key frames (with real smoke) and the video are redone with it. Cost +$0.30."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Key frames v6: real helicopter and real smoke, but the previz match is wrong",
+   "szoveg": "The real helicopter and the real smoke are good, but the helicopter's position/size/pose differs from the previz in several images (S1_b, S1_c, S2_a, S2_b, S2_c), the size does not grow evenly, and the woman in S4_b is sharp and has a visible face. So they are not on the Key frames tab. Cost +$0.57."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Key frames updated (v7, real helicopter + smoke)",
+   "szoveg": "The page shows the fresh, 1080p key frames next to the previz. v7 follows the previz position and size better, but the smoke direction of S1_c and the pose of S2_a/b/c still differ; these are noted in the comments. Cost +$0.30."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "S4: only one image",
+   "szoveg": "Endre: S4 does not need a start and an end; we use the image with the woman in the background as the start image. S4_a was removed from the Key frames tab. Upscaling only after approval (nano-banana gives 1344×768, upscaling ≈$0.01/image)."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Helicopter pose from the previz: method test",
+   "szoveg": "Endre: the angles and the smoke consistency are not good, we must match the previz; it can only get bigger; upscale only after approval. I had the smoke-free helicopter poses rendered from the previz (heli_csak/) redrawn as a real helicopter. The full-image version simplified the small machines and got the from-below views wrong; the tight-crop version follows the pose well for S2_a and S2_c, not for S2_b (it turned it to a side view). Cost +$0.55."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Key frames v8: helicopter pose taken from the previz + real helicopter + smoke levels (awaiting approval)",
+   "szoveg": "Method: I had the tight crop of the smoke-free helicopter pose rendered from the previz redrawn as a real helicopter (viewpoint and skids fixed in text), put this back into the previz image at the same place and size, and added the smoke according to the previz levels. Upscaling only after approval. Known flaws: the S1_b pose is approximate, the S1_c smoke direction, S2_c is smaller than in the previz. Cost ≈$1.20 (including the rounds)."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Key frame selection and style restoration",
+   "szoveg": "Endre: the last two images (S2_b, S2_c) are not good, and v8 lost the cinematic, grainy, bluish look. I went through all the versions (v1–v8) frame by frame next to the previz: by pose, size and smoke v8 is the best, and I restored the style with a uniform colour grade + grain. No new generation, no cost."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Back to the cinematic key frames",
+   "szoveg": "Endre: v8 (even with the colour grade) is sterile, a Blender translation, not real film; let's go back to the earlier cinematic images. I put back the v3/v6/v7 images (not v8); the pose deviations are in the comments. No cost."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Crash key frames regenerated (S2_c, S2_d)",
+   "szoveg": "Endre: the last two images (S2_c, S2_d) are not good; he accepted the rest. S2_c has the previz pose (tail upper right, nose lower left) and big smoke, S2_d is the extreme close-up of the real fuselage. The other images are unchanged. Cost +$0.30."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Endre's feedback: following the previz",
+   "szoveg": "Endre said that he had not worked with serious previz so far, because he was not sure it could be followed precisely, yet following it is the only thing that makes the end result good. He was frustrated that, with the key frames, the previz (pose, size, smoke level, style of the machine) was not followed properly, so many regenerations were needed, and that was the bulk of the cost (about $5.5 for the key frames, mostly the extra rounds). Endre's decision: no more key-frame work, production goes ahead; first only the first shot, so that he can see how I follow the previz, the style and the reference images."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "S0 video done (Kling O3 Pro, 1080p)",
+   "szoveg": "3.04 s, 307 s run time, estimated cost $0.65. File: generalt/S0_o3pro_1080.mp4. The timing of the whip, the machine's place, the tree and the lamp match the previz; the style is cinematic, bluish; the woman is in the reference pose. Endre will give feedback. Total cost so far $6.83 (budget $8), total time spent about 165 minutes."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Budget raised: max $10",
+   "szoveg": "Endre: we can go up to $10, but let's try to be efficient. So far $6.83. Plan: one attempt each for S1, S2, S3, S4; if one fails, I first look at what went wrong and only then start a new one."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "S1 video done: first version",
+   "szoveg": "140 s, estimated $0.54. Cinematic style, real machine and smoke, but it differs from the previz: the smoke is too early and too big, the machine shrinks and falls apart at the end, the building layout is different, and the Standard model gives only 720p (Pro gives 1080p, like S0). Total cost so far $7.37. This is the first version; after the rough cut we decide about regenerating."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "S1 Pro, S3, S4 videos done; S2 pending",
+   "szoveg": "S1 Pro (1080p) 218 s, S3 160 s, S4 162 s. The S2 Standard (720p) generation was started and I discarded it, because 1080p needs Pro; this does not fit the budget. In S2's place the cut gets the 1080p previz clip. Cost so far $9.83 of the $10 budget. Endre's note: the mistake was mine (Standard 720p), so he does not need to raise the budget."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "First rough cut with sound (v1 generated)",
+   "szoveg": "Endre: the crash must not be left out, and at the cut the previous shot's last frame is the start image. The S2 crash was regenerated (5 s, 1080p). Cut: S0 1.0 s, S1 3.0 s, S2 5.0 s, S3 1.5 s, S4 2.5 s = 13.0 s, with the 12 sound tracks; DaVinci project: ORLES_v8_generalt (saved); preview: ORLES_v1_generalt_hanggal.mp4 in the Helikopter-minifilm folder. Cost so far $10.54; this exceeds the $10 budget by $0.54 (because of the crash and the earlier Standard mistake)."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Continuous S1+S2 clip + v2 cut",
+   "szoveg": "From the S0 last frame (00:00:00:23) a single 8 s clip down to the crash, with shake at the end and at the start of S3 (handheld camera). Preview: ORLES_v2_folyamatos_hanggal.mp4. Total cost $11.78, the $10 budget exceeded by $1.78."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "v3: A+B clips, cut with sound",
+   "szoveg": "Start image: S0 last frame; middle: M7_b; end image: S2_d_zoom. Shake at the 5.0 s join (film time) and at the end. DaVinci: ORLES_v10_AB saved. Preview: ORLES_v3_AB_hanggal.mp4. Total cost $13.62."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "DONE: final cut (v6)",
+   "szoveg": "Final film: ORLES_VEGLEGES_v6.mp4 (13.0 s, 1080p, 24 fps, 12 sound tracks). S1+S2 as two 4 s clips through the M7_b middle image, fog veil between 0:23–9:00, shake at the join and the cuts, S4 faded (strength 3). DaVinci: ORLES_v13_vegleges saved. Total cost $13.62 (list price × 1.27 VAT, an estimate, not an invoice). The measured/machine time log totals about 84.5 minutes. I exceeded the $10 budget by $3.62 (the Standard 720p mistake, regenerating the crash twice, the iterations of the middle images)."
+  }
+ ],
+ "snittek": [
+  {
+   "id": "S0",
+   "t0": 0.0,
+   "t1": 1.0,
+   "nev": "HOOK: street scene, the filmer whips up to the helicopter",
+   "meret": "medium shot, landscape (horizontal) phone view, 28 mm",
+   "kamera": "handheld (phone POV): filming his girlfriend; at 0.4 s a fast whip up to the helicopter; at the end the machine is in the centre of the frame",
+   "mozgas": "the girlfriend poses for the camera (reference: hip pushed out, weight on one leg, the other leg stretched out, one hand on the hip, the other loose, head tilted) (an attractive, slim woman of about 28 in a body-hugging dress); behind her the street, parked cars, pedestrians, the tower block; after the whip, the sky and the small helicopter",
+   "feny": "daytime, diffuse, cold bluish",
+   "kezdo": "the woman in the centre of the frame, in the reference pose, smiling at the camera",
+   "zaro": "the helicopter in the centre of the frame, small (the opening image of S1)",
+   "atmenet": "S0→S1: cut on action: the upward whip continues, the helicopter stays in the same place in the centre of the frame",
+   "gen": "Blender previz (the woman: a mannequin) → Kling O3 edit (Pro), rendered length 3.0 s (the minimum), 1.0 s used; the woman comes from a nano-banana element image"
+  },
+  {
+   "id": "S1",
+   "t0": 1.0,
+   "t1": 4.0,
+   "nev": "Helicopter loses its balance",
+   "meret": "wide shot, from below (worm's-eye), 28 mm",
+   "kamera": "down on the street, slowly tilting up, following with a 0.25 s delay; slight handheld shake",
+   "mozgas": "within the shot: 0–0.8 s calm hover; at 0.8 the tail slips out, the helicopter tilts sideways and starts to spin horizontally, accelerating; the building on the right",
+   "feny": "cold grey-blue daylight",
+   "kezdo": "hovering helicopter in the centre of the frame, small, building on the right",
+   "zaro": "the machine is already spinning, tilted, slightly left of the centre of the frame",
+   "atmenet": "S1→S2: cut on action, same axis, size change 28→50 mm (not a jump cut)",
+   "gen": "Blender previz → Kling O3 edit (Pro), rendered length 3.5 s (margin)"
+  },
+  {
+   "id": "S2",
+   "t0": 4.0,
+   "t1": 9.0,
+   "nev": "Spin-in and fall toward the camera, extreme close-up at the end",
+   "meret": "approximate wide shot → full shot → at the end an extreme close-up (the fuselage fills the frame), 50 mm",
+   "kamera": "follows with a delay, strong shake at the end (the last 1.2 s)",
+   "mozgas": "the machine spins horizontally, tilted (a flat, wobbling rotation around the vertical axis, no somersault), falls accelerating toward the camera and the building; tips nose-down only in the last ~0.8 s",
+   "fej": "",
+   "feny": "cold; the machine's orange is the only warm spot",
+   "kezdo": "the machine in its 3.0 s state (spinning, growing)",
+   "zaro": "at 8.00 s: the fuselage fills the frame from an extreme close distance; behind it a strip of the building wall; the machine shakes strongly",
+   "atmenet": "S2→S3: smash cut + formal rhyme: the machine's shaking → the tiny vibration of the beans; the sound cuts too (grinder)",
+   "gen": "Blender previz → Kling O3 edit (Pro), rendered length 5.5 s (2.5–8.0 s, margin at the start)"
+  },
+  {
+   "id": "S3",
+   "t0": 9.0,
+   "t1": 10.5,
+   "nev": "The coffee grinder's bean hopper from outside, extreme close-up",
+   "meret": "extreme close-up from the side: the right edge of the almost full transparent plastic bean hopper and the beans (about an 80 mm look)",
+   "kamera": "static, at eye level; only minimal handheld shake, no push-in",
+   "mozgas": "the beans shift with tiny vibrations; imperfections on the plastic (scratches, wear marks); we do not see the inside of the grinder, we imagine it",
+   "feny": "warm side light, brown beans, slight reflection on the plastic",
+   "kezdo": "almost full hopper, the beans already vibrating",
+   "zaro": "the same, in the middle of grinding; the cut slices it off",
+   "atmenet": "S3→S4: cut in the middle of grinding; the grinder sound cuts off with the picture, the pump and the trickle come at once",
+   "gen": "nano-banana key frame → Kling 3.0 Pro i2v, 3 s generated, 1.5 s used"
+  },
+  {
+   "id": "S4",
+   "t0": 10.5,
+   "t1": 13.0,
+   "nev": "Coffee flows into the cup",
+   "meret": "extreme close-up, long telephoto (about a 135–200 mm look), the camera at the cup-rim line, looking horizontally (we do not see inside)",
+   "kamera": "low, at the cup-rim line, a small sideways slide, then it stops",
+   "mozgas": "a thin stream of coffee from the spouts behind the cup rim; above the rim we see the stream and the spout; the cup side is calm; at the end a drop or two on the rim",
+   "fej": "",
+   "feny": "warm, soft, slight steam light",
+   "kezdo": "spout at the top, empty cup below",
+   "zaro": "the stream thins out, the cup almost full (not visible), a hold for the last half second",
+   "atmenet": "end of the film",
+   "gen": "nano-banana key frame → Kling 3.0 Pro i2v, 3 s generated, 2.5 s used"
+  }
+ ],
+ "storyboard": [
+  {
+   "snitt": "S0",
+   "kep": "s0_t0.0.png",
+   "t": "0.0 s",
+   "megj": "the girlfriend on the phone screen",
+   "jel": [
+    [
+     0.5,
+     0.33,
+     "Girlfriend (smiling at the camera)"
+    ],
+    [
+     0.55,
+     0.28,
+     "Pose: hand on the hip"
+    ],
+    [
+     0.5,
+     0.54,
+     "Summer dress"
+    ],
+    [
+     0.3,
+     0.55,
+     "Roadway, yellow centre line"
+    ],
+    [
+     0.82,
+     0.4,
+     "Parked cars"
+    ],
+    [
+     0.6,
+     0.45,
+     "Pedestrians"
+    ],
+    [
+     0.72,
+     0.15,
+     "Tower block facade"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "The girlfriend in the centre of the frame, visible from the waist to the knees, posing for the camera: weight on the right leg, the left leg stretched out, hip pushed out, the right hand on the hip, the left loose, her head slightly tilted."
+    ],
+    [
+     "Midground",
+     "Behind her the street: the roadway with a yellow centre line, parked cars on the right and two pedestrians."
+    ],
+    [
+     "Background",
+     "Tall glass towers on both sides, a narrow strip of sky in the middle."
+    ],
+    [
+     "Light and colour",
+     "Daytime, diffuse, cold bluish light; the pink-red of the woman's dress is the only vivid spot."
+    ],
+    [
+     "Motion",
+     "The woman poses (gently shifting her weight to the other leg, smiling), the background is still."
+    ],
+    [
+     "Kamera",
+     "Handheld phone camera (landscape picture), the camera looks at the woman, slight shake; there could be a REC indicator in the corner."
+    ],
+    [
+     "Hang",
+     "The street noise dominates: distant traffic, pedestrians; the helicopter is barely audible (layer R1 starts at 0.6 s, very quietly)."
+    ]
+   ]
+  },
+  {
+   "snitt": "S0",
+   "kep": "s0_t0.5.png",
+   "t": "0.5 s",
+   "megj": "the whip: the camera jerks upward",
+   "jel": [
+    [
+     0.48,
+     0.27,
+     "Helicopter (appears)"
+    ],
+    [
+     0.1,
+     0.1,
+     "Tree canopy"
+    ],
+    [
+     0.85,
+     0.2,
+     "Tower block facade"
+    ],
+    [
+     0.47,
+     0.95,
+     "The girlfriend slips out of the frame"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "At the bottom only the girlfriend's head is visible as it slips out of the frame; on the left the tree canopy."
+    ],
+    [
+     "Midground",
+     "Instead of the street, the sides of buildings, the sky in the middle."
+    ],
+    [
+     "Background",
+     "The sky in the middle, the tower on the right, a lower background building on the left."
+    ],
+    [
+     "Light and colour",
+     "Cold blue-grey light."
+    ],
+    [
+     "Motion",
+     "A fast tilt upward: the woman disappears, the helicopter appears."
+    ],
+    [
+     "Kamera",
+     "The phone camera jerks upward, the image may blur (motion), and it settles toward the end."
+    ],
+    [
+     "Hang",
+     "The street noise stays, the rotor noise starts to be heard."
+    ]
+   ]
+  },
+  {
+   "snitt": "S0",
+   "kep": "s0_t0.95.png",
+   "t": "0.95 s",
+   "megj": "the helicopter in the centre of the frame, this is the opening image of S1",
+   "jel": [
+    [
+     0.5,
+     0.5,
+     "Helicopter (HOOK)"
+    ],
+    [
+     0.04,
+     0.3,
+     "Tree canopy"
+    ],
+    [
+     0.77,
+     0.45,
+     "Tower block facade"
+    ],
+    [
+     0.9,
+     0.5,
+     "Street lamp"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "On the left the edge of the tree canopy, on the right the lamp head of the street lamp."
+    ],
+    [
+     "Midground",
+     "In the centre of the frame, small, the white-orange news helicopter hovers."
+    ],
+    [
+     "Background",
+     "On the right the tower block facade, in the middle background buildings and sky."
+    ],
+    [
+     "Light and colour",
+     "Cold diffuse light."
+    ],
+    [
+     "Motion",
+     "The camera has stopped on the helicopter; the machine is still hovering calmly."
+    ],
+    [
+     "Kamera",
+     "The whip-up is over, the image is stable; from here the cut goes to S1."
+    ],
+    [
+     "Hang",
+     "The street noise stays loud, the rotor audibly grows: the hook (the viewer is watching the helicopter)."
+    ]
+   ]
+  },
+  {
+   "snitt": "S1",
+   "kep": "s1_t0.0.png",
+   "t": "1.0 s",
+   "megj": "calm hover",
+   "jel": [
+    [
+     0.5,
+     0.5,
+     "Helikopter"
+    ],
+    [
+     0.8,
+     0.35,
+     "Tower block facade"
+    ],
+    [
+     0.79,
+     0.64,
+     "Street lamp"
+    ],
+    [
+     0.06,
+     0.15,
+     "Tree canopy"
+    ],
+    [
+     0.27,
+     0.55,
+     "Background buildings"
+    ],
+    [
+     0.35,
+     0.08,
+     "Sky"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "In the top-left corner the dark green canopy of a tree frames the picture (slightly overhanging), on the right the globe lamp head of the street lamp. The camera stands in the street, looking up from below."
+    ],
+    [
+     "Midground",
+     "On the right the facade of the tall glass tower runs diagonally upward (because of perspective), with a glass band and a slab line on every floor. In the centre of the frame, small (about 5% of the width), the white-orange news helicopter hovers, its main rotor spread out."
+    ],
+    [
+     "Background",
+     "On the left two lower background buildings, behind them a light grey-blue sky with a few clouds. The top of the tower stays out of the frame."
+    ],
+    [
+     "Light and colour",
+     "Cold, diffuse daylight; the machine's orange is the only warm spot."
+    ],
+    [
+     "Motion",
+     "Nothing moves suddenly: the machine sways slightly."
+    ],
+    [
+     "Kamera",
+     "Camera down at street level, tilting up; 28 mm, hardly perceptible handheld shake."
+    ],
+    [
+     "Hang",
+     "Quiet distant city noise, steady main-rotor chopping (R1, R3)."
+    ]
+   ]
+  },
+  {
+   "snitt": "S1",
+   "kep": "s1_t0.9.png",
+   "t": "1.9 s",
+   "megj": "first fault: it tilts, slips",
+   "jel": [
+    [
+     0.5,
+     0.5,
+     "Helicopter (tilted)"
+    ],
+    [
+     0.78,
+     0.65,
+     "Street lamp"
+    ],
+    [
+     0.06,
+     0.15,
+     "Tree canopy"
+    ],
+    [
+     0.8,
+     0.3,
+     "Tower block facade"
+    ],
+    [
+     0.25,
+     0.55,
+     "Background buildings"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "In the top-left corner the dark green canopy of a tree frames the picture (slightly overhanging), on the right the globe lamp head of the street lamp."
+    ],
+    [
+     "Midground",
+     "At 0.8 s the machine loses its balance: it tilts sideways, its tail slips out of line, the rotor appears as an ellipse. Still small in the frame."
+    ],
+    [
+     "Background",
+     "On the right the tower facade with glass bands, on the left the background buildings."
+    ],
+    [
+     "Sky",
+     "A blue-grey sky with a few small clouds."
+    ],
+    [
+     "Light and colour",
+     "Cold diffuse light, the machine's orange point."
+    ],
+    [
+     "Motion",
+     "A sudden tilt and sideways slide, no falling yet."
+    ],
+    [
+     "Kamera",
+     "The camera follows the machine with a 0.25 s delay: the machine moves slightly away from the centre of the frame, then the camera catches up."
+    ],
+    [
+     "Hang",
+     "The engine coughs (R2 enters at 0.8 s), the rotor rhythm is irregular; the city noise stays quiet."
+    ]
+   ]
+  },
+  {
+   "snitt": "S1",
+   "kep": "s1_t1.9.png",
+   "t": "2.9 s",
+   "megj": "spinning, accelerating",
+   "jel": [
+    [
+     0.5,
+     0.5,
+     "Helicopter (spinning)"
+    ],
+    [
+     0.76,
+     0.61,
+     "Street lamp"
+    ],
+    [
+     0.8,
+     0.3,
+     "Tower block facade"
+    ],
+    [
+     0.2,
+     0.5,
+     "Background buildings"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "On the right the lamp head of the street lamp, on the left the edge of the tree canopy."
+    ],
+    [
+     "Midground",
+     "The machine spins horizontally, tilted; the glass nose and the orange belly alternate, the skids and the tail rotate around. It is somewhat bigger and lower."
+    ],
+    [
+     "Background",
+     "The tower facade on the right, the background buildings on the left."
+    ],
+    [
+     "Sky",
+     "A greyish-blue sky."
+    ],
+    [
+     "Light and colour",
+     "Cold diffuse light, the machine's orange-white colour stands out."
+    ],
+    [
+     "Motion",
+     "The spin accelerates, the machine slowly sinks."
+    ],
+    [
+     "Kamera",
+     "The camera follows with a delay."
+    ],
+    [
+     "Hang",
+     "A rising metallic whine (R4), the coughing engine fades."
+    ]
+   ]
+  },
+  {
+   "snitt": "S1",
+   "kep": "s1_t2.95.png",
+   "t": "3.95 s",
+   "megj": "spinning, before the cut",
+   "jel": [
+    [
+     0.5,
+     0.5,
+     "Helicopter (spinning)"
+    ],
+    [
+     0.75,
+     0.57,
+     "Street lamp"
+    ],
+    [
+     0.8,
+     0.3,
+     "Tower block facade"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "The lamp head on the right, the tree foliage is already outside the frame."
+    ],
+    [
+     "Midground",
+     "The machine spins tilted and horizontal, the skids and the glass nose are visible; about 10% of the width."
+    ],
+    [
+     "Background",
+     "The tower facade as a large band on the right, a grey background building on the left."
+    ],
+    [
+     "Sky",
+     "A light blue sky with a few clouds."
+    ],
+    [
+     "Light and colour",
+     "Cold diffuse light."
+    ],
+    [
+     "Motion",
+     "No falling yet: the machine sinks, spinning and tilted."
+    ],
+    [
+     "Kamera",
+     "On the next frame (3.0 s) a cut: a tighter crop (50 mm), from the same moment."
+    ],
+    [
+     "Hang",
+     "The whine keeps rising; at the cut the sound continues (bridge sound)."
+    ]
+   ]
+  },
+  {
+   "snitt": "S2",
+   "kep": "s2_t3.0.png",
+   "t": "4.0 s",
+   "megj": "tighter crop (50 mm), the same moment",
+   "jel": [
+    [
+     0.5,
+     0.5,
+     "Helikopter"
+    ],
+    [
+     0.94,
+     0.62,
+     "Street lamp (at the edge)"
+    ],
+    [
+     0.8,
+     0.35,
+     "Tower block facade"
+    ],
+    [
+     0.18,
+     0.55,
+     "Background building"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "The lamp head on the right edge, half overhanging."
+    ],
+    [
+     "Midground",
+     "The machine spins tilted, the 3.0 s state; it fills about 14% of the frame."
+    ],
+    [
+     "Background",
+     "The tower facade on the right side, a low background building on the left."
+    ],
+    [
+     "Sky",
+     "A lighter blue sky."
+    ],
+    [
+     "Light and colour",
+     "Cold diffuse light."
+    ],
+    [
+     "Motion",
+     "The horizontal spin continues."
+    ],
+    [
+     "Kamera",
+     "50 mm: the frame is tighter, the machine bigger; the camera axis does not change (cut on action)."
+    ],
+    [
+     "Hang",
+     "The whine continues, at 3.5 s the falling approach (R5) enters."
+    ]
+   ]
+  },
+  {
+   "snitt": "S2",
+   "kep": "s2_t4.5.png",
+   "t": "5.5 s",
+   "megj": "falling, approaching, spinning tilted",
+   "jel": [
+    [
+     0.5,
+     0.5,
+     "Helicopter (falling)"
+    ],
+    [
+     0.93,
+     0.61,
+     "Street lamp"
+    ],
+    [
+     0.8,
+     0.3,
+     "Tower block facade"
+    ],
+    [
+     0.2,
+     0.55,
+     "Background buildings"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "The lamp head on the right edge."
+    ],
+    [
+     "Midground",
+     "The machine already fills about 22% of the frame, spinning tilted and horizontal; the glass nose, the skids and the rotor blades appear diagonally."
+    ],
+    [
+     "Background",
+     "The tower facade on the right, the floor bands run quickly past it."
+    ],
+    [
+     "Sky",
+     "Blue sky behind the machine."
+    ],
+    [
+     "Light and colour",
+     "Cold diffuse light."
+    ],
+    [
+     "Motion",
+     "The fall accelerates, the machine heads toward the camera; no somersault yet."
+    ],
+    [
+     "Kamera",
+     "The camera follows, with a small delay."
+    ],
+    [
+     "Hang",
+     "The approaching roar grows (R5), the whine rises."
+    ]
+   ]
+  },
+  {
+   "snitt": "S2",
+   "kep": "s2_t6.0.png",
+   "t": "7.0 s",
+   "megj": "spinning tilted, growing; not somersaulting yet",
+   "jel": [
+    [
+     0.5,
+     0.5,
+     "Helicopter (large)"
+    ],
+    [
+     0.9,
+     0.6,
+     "Street lamp"
+    ],
+    [
+     0.8,
+     0.3,
+     "Tower block facade"
+    ],
+    [
+     0.2,
+     0.55,
+     "Background buildings"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "The lamp head on the right."
+    ],
+    [
+     "Midground",
+     "The machine fills about 40% of the frame: the glass nose, the orange belly and the two skids are clearly visible, the rotor blades cut diagonally across the frame."
+    ],
+    [
+     "Background",
+     "The tower facade on the right, next to it the side of a background building."
+    ],
+    [
+     "Sky",
+     "Blue sky in the background."
+    ],
+    [
+     "Light and colour",
+     "Cold diffuse light, the machine's colours sharp."
+    ],
+    [
+     "Motion",
+     "A fast horizontal spin, an accelerating fall."
+    ],
+    [
+     "Kamera",
+     "The camera delay is perceptible: the machine slides a little around the centre of the frame."
+    ],
+    [
+     "Hang",
+     "Air-pressure noise starts to enter toward the end (R6 at 7.0 s)."
+    ]
+   ]
+  },
+  {
+   "snitt": "S2",
+   "kep": "s2_t7.2.png",
+   "t": "8.2 s",
+   "megj": "very close, the somersault begins here",
+   "jel": [
+    [
+     0.5,
+     0.53,
+     "Helicopter (glass nose, skids)"
+    ],
+    [
+     0.82,
+     0.53,
+     "Street lamp"
+    ],
+    [
+     0.55,
+     0.35,
+     "Tower block facade"
+    ],
+    [
+     0.12,
+     0.6,
+     "Background building"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "The lamp head on the right."
+    ],
+    [
+     "Midground",
+     "The machine fills the frame; the dome of the glass nose very close, the skids with their struts, the rotor blades diagonal; the machine tips over: its nose turns down."
+    ],
+    [
+     "Background",
+     "Behind it the tower facade, on the left the corner of a background building."
+    ],
+    [
+     "Sky",
+     "The sky is barely visible."
+    ],
+    [
+     "Light and colour",
+     "Cold light, the machine white-orange."
+    ],
+    [
+     "Motion",
+     "The somersault begins (last ~0.8 s)."
+    ],
+    [
+     "Kamera",
+     "The camera starts to shake (the shaking increases)."
+    ],
+    [
+     "Hang",
+     "A metallic crack, window rattling (R6), the roar peaks."
+    ]
+   ]
+  },
+  {
+   "snitt": "S2",
+   "kep": "s2_t7.95.png",
+   "t": "8.95 s",
+   "megj": "extreme close-up: the fuselage fills the frame, the cut is here",
+   "jel": [
+    [
+     0.5,
+     0.5,
+     "Helicopter fuselage"
+    ],
+    [
+     0.1,
+     0.5,
+     "Orange belly"
+    ],
+    [
+     0.1,
+     0.15,
+     "Tower block facade"
+    ],
+    [
+     0.88,
+     0.28,
+     "Rotor mast and rotor head"
+    ],
+    [
+     0.3,
+     0.1,
+     "Oldalablak"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "The fuselage fills the frame, at the edge of the picture the arc of the orange belly and the rotor mast."
+    ],
+    [
+     "Midground",
+     "The white fuselage, the glass window and the orange band; a rotor blade cuts diagonally across the frame."
+    ],
+    [
+     "Background",
+     "On the left side one more strip of the tower facade."
+    ],
+    [
+     "Sky",
+     "No sky."
+    ],
+    [
+     "Light and colour",
+     "Cold light; the fuselage white, an orange band, a grey mast."
+    ],
+    [
+     "Motion",
+     "The spin keeps accelerating, the machine almost hits."
+    ],
+    [
+     "Kamera",
+     "The shaking at its peak; on the next frame (8.0 s) a smash cut."
+    ],
+    [
+     "Hang",
+     "3 frames of silence (7.88–8.00 s), then the grinder enters."
+    ]
+   ]
+  },
+  {
+   "snitt": "S3",
+   "kep": "s3_a.png",
+   "t": "9.0 s",
+   "megj": "extreme close-up of the bean hopper, almost full",
+   "jel": [
+    [
+     0.35,
+     0.55,
+     "Coffee beans (the hopper almost full)"
+    ],
+    [
+     0.35,
+     0.04,
+     "Lid rim"
+    ],
+    [
+     0.68,
+     0.5,
+     "The right edge of the hopper"
+    ],
+    [
+     0.78,
+     0.3,
+     "Vibration marks"
+    ],
+    [
+     0.5,
+     0.33,
+     "Wear mark on the plastic"
+    ],
+    [
+     0.43,
+     0.42,
+     "Scratch on the plastic"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "Close up, the wall of the transparent plastic bean hopper with scratches and matt wear marks; on the right the edge of the hopper, beyond it the background."
+    ],
+    [
+     "Midground",
+     "In the hopper the dark brown beans, the hopper almost full; the beans shift with tiny vibrations."
+    ],
+    [
+     "Background",
+     "Blurred, bright kitchen, on the right side of the hopper."
+    ],
+    [
+     "Light and colour",
+     "Warm side light, brown beans, slight reflection on the plastic."
+    ],
+    [
+     "Motion",
+     "Only the beans' tiny vibration; the vibration marks on the right show it; we do not see inside the grinder."
+    ],
+    [
+     "Kamera",
+     "Static, at eye level, minimal handheld shake; no push-in."
+    ],
+    [
+     "Hang",
+     "A loud coffee grinder (R7), the rattling of the beans in the hopper (R8); the sound cuts with the picture at 9.5 s."
+    ]
+   ]
+  },
+  {
+   "snitt": "S3",
+   "kep": "s3_b.png",
+   "t": "9.75 s",
+   "megj": "the beans vibrate somewhere else, the same image",
+   "jel": [
+    [
+     0.4,
+     0.55,
+     "Coffee beans (in another position)"
+    ],
+    [
+     0.4,
+     0.04,
+     "Lid rim"
+    ],
+    [
+     0.68,
+     0.5,
+     "The right edge of the hopper"
+    ],
+    [
+     0.65,
+     0.33,
+     "Wear mark"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "The same bean hopper, the scratches and marks in the same places."
+    ],
+    [
+     "Midground",
+     "The beans in another position: the vibration has rearranged them, the hopper is still almost full."
+    ],
+    [
+     "Background",
+     "Blurred kitchen."
+    ],
+    [
+     "Light and colour",
+     "Unchanged."
+    ],
+    [
+     "Motion",
+     "Tiny vibration, nothing else."
+    ],
+    [
+     "Kamera",
+     "The same, not moving."
+    ],
+    [
+     "Hang",
+     "The grinder is loud in the middle of grinding, the sound goes on until the cut."
+    ]
+   ]
+  },
+  {
+   "snitt": "S4",
+   "kep": "s4_t1.png",
+   "t": "10.5 s",
+   "megj": "extreme close-up, at the cup-rim line",
+   "jel": [
+    [
+     0.37,
+     0.55,
+     "Spouts (coffee machine)"
+    ],
+    [
+     0.4,
+     0.78,
+     "Coffee stream"
+    ],
+    [
+     0.5,
+     0.9,
+     "Cup rim (we do not see inside)"
+    ],
+    [
+     0.85,
+     0.9,
+     "Cup handle"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "The rim of the cup, the camera exactly at the rim line, so we do not see inside; on the right the cup's handle."
+    ],
+    [
+     "Midground",
+     "From the two spouts of the group head two thin, continuous streams of coffee flow down behind the rim."
+    ],
+    [
+     "Background",
+     "Blurred, bright coffee-machine body."
+    ],
+    [
+     "Light and colour",
+     "Warm, soft light; dark brown coffee, a white cup."
+    ],
+    [
+     "Motion",
+     "The stream flows steadily; the cup is calm."
+    ],
+    [
+     "Kamera",
+     "Low, looking horizontally, a long telephoto (extreme close), a slow sideways slide."
+    ],
+    [
+     "Hang",
+     "Immediately pump hum (R9) and trickle (R10) at 9.5 s."
+    ]
+   ]
+  },
+  {
+   "snitt": "S4",
+   "kep": "s4_t2.png",
+   "t": "12.5 s",
+   "megj": "the stream thins, drops on the rim",
+   "jel": [
+    [
+     0.37,
+     0.55,
+     "Spouts"
+    ],
+    [
+     0.4,
+     0.8,
+     "Thinner coffee stream"
+    ],
+    [
+     0.35,
+     0.93,
+     "Drops on the rim"
+    ],
+    [
+     0.85,
+     0.9,
+     "Cup handle"
+    ]
+   ],
+   "leiras": [
+    [
+     "Foreground",
+     "The cup at the rim line; a few drops of coffee on the rim."
+    ],
+    [
+     "Midground",
+     "The stream is thinner, the cup almost full (not visible)."
+    ],
+    [
+     "Background",
+     "Blurred coffee machine."
+    ],
+    [
+     "Light and colour",
+     "Warm, soft light."
+    ],
+    [
+     "Motion",
+     "The trickle slows; a hold for the last half second."
+    ],
+    [
+     "Kamera",
+     "It stops."
+    ],
+    [
+     "Hang",
+     "The trickle fades (R10), the pump falls silent (R9); the end at 12.0 s."
+    ]
+   ]
+  }
+ ],
+ "atmeneti_lap": [
+  [
+   "S1→S2 (3.0 s)",
+   "cut on action, size change 28→50 mm",
+   "The motion continues, the centre of the image plane is the same; the viewer does not lose the machine",
+   "Kling may draw a slightly different machine in two separate generations: both are made from the same Blender element and with the same element image"
+  ],
+  [
+   "S2→S3 (8.0 s)",
+   "smash cut + formal rhyme (shaking → vibration)",
+   "It cuts before the peak: the machine's shaking is continued by the tiny vibration of the beans; the sound of the grinder is the punchline",
+   "Kling may exaggerate the vibration of the beans (jumping, rotating): the prompt asks for only a tiny vibration; the key frame is a roughly full hopper as in the storyboard"
+  ],
+  [
+   "S3→S4 (9.5 s)",
+   "cut in the middle of grinding (no stop)",
+   "The shot is short (1.5 s), there is no time and no need for a stop; after the abruptly cut noise the calm trickle gives the contrast",
+   "The sound must cut exactly on the frame: the grinder's last sound and the pump's first sound on the same 228th frame; the light of the two coffee shots should match (shared Look block)"
+  ]
+ ],
+ "gate": [
+  [
+   "Is the story understandable?",
+   "Yes",
+   "catastrophe → everyday machine: the punchline rests on the sound and the formal rhyme; the sound transition carries this"
+  ],
+  [
+   "Is the motion followable?",
+   "Yes",
+   "one main subject motion and one main camera motion per shot"
+  ],
+  [
+   "Is the space clear?",
+   "Yes",
+   "the building is always on the right side of the frame, the machine comes toward the camera"
+  ],
+  [
+   "Does the rhythm work?",
+   "Yes",
+   "3.0 / 5.0 / 1.5 / 2.5 s; the shortest ≥0.8 s; the tension builds until 8 s, then a fast change"
+  ],
+  [
+   "Is everything necessary there?",
+   "Conditionally",
+   "risk: Kling O3 may smooth out the edited-in dynamics; the helicopter test decides this, which is why the helicopter comes first"
+  ]
+ ],
+ "hang": {
+  "palette": {
+   "P1": "helicopter: main rotor, turbine",
+   "P2": "mechanical emergency: coughing, whine, crack",
+   "P3": "coffee grinder + beans",
+   "P4": "coffee machine: pump, trickle",
+   "P5": "street space"
+  },
+  "markerek": [
+   [
+    1.0,
+    "cut: S0→S1"
+   ],
+   [
+    1.8,
+    "first fault (the engine coughs)"
+   ],
+   [
+    4.0,
+    "cut: S1→S2"
+   ],
+   [
+    8.2,
+    "the grinder fades into the rotor noise"
+   ],
+   [
+    9.0,
+    "cut: S2→S3 (the grinder is already full)"
+   ],
+   [
+    10.5,
+    "cut in the middle of grinding, the pump enters"
+   ]
+  ]
+ },
+ "koltseg": {
+  "afa": 1.27,
+  "terv": [
+   {
+    "t": "Blender previz and mockup",
+    "szolg": "helyi",
+    "menny": "—",
+    "lista": 0.0,
+    "megj": "ingyenes"
+   },
+   {
+    "t": "S0 Kling O3 Pro edit (HOOK, 3.0 s is the minimum, 1.0 s used)",
+    "szolg": "fal.ai",
+    "menny": "3.0 s × $0.168",
+    "lista": 0.504,
+    "megj": "Standard: $0.126/s"
+   },
+   {
+    "t": "S1 Kling O3 Pro edit (video-to-video)",
+    "szolg": "fal.ai",
+    "menny": "3.5 s × $0.168",
+    "lista": 0.588,
+    "megj": "Standard: $0.126/s"
+   },
+   {
+    "t": "S2 Kling O3 Pro edit (video-to-video)",
+    "szolg": "fal.ai",
+    "menny": "5.5 s × $0.168",
+    "lista": 0.924,
+    "megj": "Standard: $0.126/s"
+   },
+   {
+    "t": "S3 Kling 3.0 Pro image-to-video",
+    "szolg": "fal.ai",
+    "menny": "3 s × $0.112",
+    "lista": 0.336,
+    "megj": "1.5 s used"
+   },
+   {
+    "t": "S4 Kling 3.0 Pro image-to-video",
+    "szolg": "fal.ai",
+    "menny": "3 s × $0.112",
+    "lista": 0.336,
+    "megj": "2.5 s used"
+   },
+   {
+    "t": "Key frames/elements (helicopter, building, woman, 2 coffee images)",
+    "szolg": "fal.ai",
+    "menny": "5 images × $0.039",
+    "lista": 0.195,
+    "megj": "the price still has to be checked on the model page"
+   }
+  ],
+  "eleven_kredit_terv": 1415,
+  "eleven_usd_per_kredit": 7.86e-05,
+  "eleven_megj": "Creator plan: ($22 × 1.27) ÷ 355,580 credits, a prorated cost; an estimate of the credits used so far (812 + 353 + 60 + 190)",
+  "retry": 0.4,
+  "naplo": [
+   {
+    "d": "2026-12-18",
+    "mit": "Sound: generating 10 layers + 6 regenerations (R4, R5, R6, R9, R10 ×2), ~1225 credits estimated",
+    "szolg": "ElevenLabs (prorated)",
+    "usd": 0.096
+   },
+   {
+    "d": "2026-12-18",
+    "mit": "Sound v3: generating R12 (engine noise) and R13 (alarm), ~190 credits",
+    "szolg": "ElevenLabs (prorated)",
+    "usd": 0.015
+   },
+   {
+    "d": "2026-12-18",
+    "mit": "Base images: 5 × nano-banana/edit (S0–S4), 62 s",
+    "szolg": "fal.ai",
+    "usd": 0.25,
+    "ido_mp": 62
+   },
+   {
+    "d": "2026-12-18",
+    "mit": "Base images round 2 (cinematic style): 5 × nano-banana/edit, 71 s",
+    "szolg": "fal.ai",
+    "usd": 0.25,
+    "ido_mp": 71
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Base image S2 regeneration (smoke only from the helicopter, closer): 1 × nano-banana/edit, 13 s",
+    "szolg": "fal.ai",
+    "usd": 0.05,
+    "ido_mp": 13
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "S1 Kling O3 Standard edit TEST (3.4 s, 720p, 1 reference image): 111 s, without start/end images",
+    "szolg": "fal.ai",
+    "usd": 0.56,
+    "ido_mp": 111
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Key frames: 15 nano-banana/edit (10 + 5 redone), about 4 minutes of generation time",
+    "szolg": "fal.ai",
+    "usd": 0.74,
+    "ido_mp": 240
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Upscaling key frames to 1080p: 14 × aura-sr 4× (estimated)",
+    "szolg": "fal.ai",
+    "usd": 0.03
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Helicopter character sheet: 1 × nano-banana/edit",
+    "szolg": "fal.ai",
+    "usd": 0.05,
+    "ido_mp": 13
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Key frames regenerated to match the previz: 16 × nano-banana/edit (3 rounds: v3 8, v4 5, v5 3) + 9 upscales (estimated)",
+    "szolg": "fal.ai",
+    "usd": 0.82
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Helicopter character sheet v2 (more elaborate, with the full tail): 1 × nano-banana/edit, 13 s",
+    "szolg": "fal.ai",
+    "usd": 0.05,
+    "ido_mp": 13
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Helicopter character sheet v3: 6 × nano-banana (1 text→image + 5 edits), 79 s",
+    "szolg": "fal.ai",
+    "usd": 0.3,
+    "ido_mp": 79
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Key frames with the real helicopter + real smoke (v6, 8 images) + S4_b woman in the background (1 image), 9 × nano-banana/edit; check: several images do not match the previz, not yet on the Key frames tab",
+    "szolg": "fal.ai",
+    "usd": 0.57,
+    "ido_mp": 225
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "S4_b again: a blurred woman in the background (waist–hips, right side, neutral pose), 1 × nano-banana/edit, 15 s",
+    "szolg": "fal.ai",
+    "usd": 0.05,
+    "ido_mp": 15
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Helicopter key frames v7 (5 × nano-banana/edit) + 10 upscales to 1080p",
+    "szolg": "fal.ai",
+    "usd": 0.3,
+    "ido_mp": 147
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Helicopter-pose tests from the previz (helicopter only): 8 full-image + 3 tight-crop redraws, 11 × nano-banana/edit; not yet a final key frame",
+    "szolg": "fal.ai",
+    "usd": 0.55,
+    "ido_mp": 165
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Helicopter pose and key frame v8: tight-crop machine redraw in 2 rounds (14 images) + 10 full key frames, 24 × nano-banana/edit",
+    "szolg": "fal.ai",
+    "usd": 1.2,
+    "ido_mp": 430
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Crash key frames: S2_c (2 variants) + S2_d (2+2 variants), 6 × nano-banana/edit",
+    "szolg": "fal.ai",
+    "usd": 0.3,
+    "ido_mp": 67
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "S0 video: Kling O3 Pro video-to-video edit, 1080p, 3.04 s, 307 s run time (an estimate at list price)",
+    "szolg": "fal.ai",
+    "usd": 0.65,
+    "ido_mp": 307
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "S1 video: Kling O3 Standard video-to-video edit, 3.375 s, 720p output, 140 s run time (an estimate at list price)",
+    "szolg": "fal.ai",
+    "usd": 0.54,
+    "ido_mp": 140
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "S1 video again: Kling O3 Pro video-to-video edit, 1080p, 3.375 s, 218 s (an estimate at list price)",
+    "szolg": "fal.ai",
+    "usd": 0.72,
+    "ido_mp": 218
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "S3 video: Kling 3.0 Pro image-to-video, start+end image, 3.04 s, 160 s (an estimate at list price)",
+    "szolg": "fal.ai",
+    "usd": 0.43,
+    "ido_mp": 160
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "S4 video: Kling 3.0 Pro image-to-video, start image, 3.04 s, 162 s (an estimate at list price)",
+    "szolg": "fal.ai",
+    "usd": 0.43,
+    "ido_mp": 162
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "S2 video (O3 Standard, 720p) started and discarded: the fal.ai-side job was probably billed (an estimate, 5.5 s × $0.126 × 1.27)",
+    "szolg": "fal.ai",
+    "usd": 0.88
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "S2 crash: Kling 3.0 Pro image-to-video, 5.04 s, 1080p, start image = S1 last frame, end image = S2_d, 161 s (an estimate at list price)",
+    "szolg": "fal.ai",
+    "usd": 0.71,
+    "ido_mp": 161
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "New foggy end image (S2_d_ko): 2 × nano-banana/edit, 39 s",
+    "szolg": "fal.ai",
+    "usd": 0.1,
+    "ido_mp": 39
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "S1+S2 continuous clip (S12): Kling 3.0 Pro i2v, 8 s, 1080p, start = S0 last frame, end = S2_d_ko (an estimate at list price)",
+    "szolg": "fal.ai",
+    "usd": 1.14,
+    "ido_mp": 143
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Middle key frame M: 2 × nano-banana/edit, 16 s",
+    "szolg": "fal.ai",
+    "usd": 0.1,
+    "ido_mp": 16
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Middle-image experiments M2–M5 (nano-banana, 4 × 2 images)",
+    "szolg": "fal.ai",
+    "usd": 0.4,
+    "ido_mp": 90
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Middle image M6 (background swap, did not work) and M7 (moving the machine and smoke onto the start image's background): 2 × 2 images",
+    "szolg": "fal.ai",
+    "usd": 0.2,
+    "ido_mp": 41
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "S1+S2 again: clip A (4 s) + clip B (4 s), Kling 3.0 Pro i2v, 1080p, cfg 0.7, detailed prompts (an estimate at list price)",
+    "szolg": "fal.ai",
+    "usd": 1.14,
+    "ido_mp": 127
+   }
+  ],
+  "keret_cel": 4.0,
+  "keret_max": 10,
+  "osszes_becsult": 13.62
+ },
+ "otlet": {
+  "cim": "The core idea (Endre, 2026-12-18)",
+  "idezet": "We see a helicopter that loses its balance, spins in, crashes down and almost smashes into the building. Sound effect: it approaches us (the camera), almost falls on us. It does not crash completely, the shot is at the moment just before impact. The sound turns into a loud coffee grinding and the shot shows the grinder of a coffee machine, from very close we see the coffee beans (very short), then a cut and we see the coffee flowing out of the professional coffee machine, again a close-up with the cup. Let's work out the short video in order! 0–8 s helicopter, 8–12 s the two coffee shots. Shot plan, storyboard and sound with the timing should be done!",
+  "keretek": [
+   "Length: 10–12 s (it became 12.0 s), 0–8 s helicopter, 8–12 s the two coffee shots",
+   "The process is tracked on a separate HTML page; please append the new steps there",
+   "Costs on a separate tab, from the very beginning",
+   "Sound: from the ElevenLabs budget, everything else: fal.ai",
+   "Previz in Blender; the moving shots with Kling O3 video-to-video edit, the coffee shots with Kling 3.0 Pro image-to-video",
+   "The edit and the sound tracks in DaVinci (as in KARANTÉN)"
+  ]
+ },
+ "ido_megj": "An estimate from file timestamps and the session (about 22:10 to 23:10), active working time. The time for step 8 is an obsolete test render, it has to be redone.",
+ "hang_meres": [
+  [
+   "Mix length",
+   "13.000 s",
+   "the length of the film (312 frames)",
+   "rendben"
+  ],
+  [
+   "Opening street noise (0–1.5 s)",
+   "−28…−29 dB (the quietest part of the mix), the helicopter is barely audible",
+   "the street noise dominates at the start",
+   "rendben"
+  ],
+  [
+   "The helicopter's escalation",
+   "−19 dB (2 s) → −13 dB (7.5 s): about a 6 dB rise, together with the noises (coughing, engine noise, alarm)",
+   "ominously growing louder, ever worse noises",
+   "fine, to be checked by ear"
+  ],
+  [
+   "Transition into the grinder (8.2–9.6 s)",
+   "before the cut (8.2–8.6 s) −14.3 dB, after (9.6–10.0 s) −14.5 dB: a difference of 0.2 dB",
+   "continuous transition, the same loudness",
+   "rendben"
+  ],
+  [
+   "Cut in the middle of grinding",
+   "10.5 s: the grinder cuts with the picture, the pump and the trickle enter at once",
+   "no silence",
+   "rendben"
+  ],
+  [
+   "Loudness",
+   "−15.8 LUFS (without compressor), −0.2 dB gain, limiter −1.5 dB",
+   "target −16 LUFS",
+   "rendben"
+  ],
+  [
+   "Sound-designer check",
+   "9 OK, 3 warnings (all intentional: many layers at the peak, a variation of the M1 motif, the hierarchy of the first second), 0 errors",
+   "",
+   "rendben"
+  ]
+ ],
+ "hang_megj": "v4: real recordings are the base (helicopter: Mixkit 2700, 2704, 2719; street noise: Mixkit 375; coffee grinder: Bigsoundbank 2539 CC0; coffee machine: Bigsoundbank 3050 CC0; trickle: Mixkit 1310), with the generated layers built on top (coughing engine R2, whine R4, air pressure R6, ever worse engine noise R12, alarm R13). I turned the compressor off so the escalation would not flatten.",
+ "media": {
+  "mix": "DaVinci/mix_ellenorzo.wav",
+  "elonezet": "DaVinci/elonezet_kep_hang.mp4",
+  "savok": [
+   [
+    "R1",
+    "helicopter hovering, main rotor"
+   ],
+   [
+    "R2",
+    "the engine coughs, first fault"
+   ],
+   [
+    "R3",
+    "street space"
+   ],
+   [
+    "R4",
+    "rising whine (spin-in)"
+   ],
+   [
+    "R5",
+    "falling approach"
+   ],
+   [
+    "R6",
+    "air pressure, glass rattling on the building"
+   ],
+   [
+    "R7",
+    "coffee grinder, loud"
+   ],
+   [
+    "R8",
+    "the rattling of the beans in the hopper"
+   ],
+   [
+    "R9",
+    "espresso pump hum"
+   ],
+   [
+    "R10",
+    "coffee flows into the cup"
+   ]
+  ],
+  "mix_v2": "DaVinci/mix_ellenorzo_v2.wav",
+  "elonezet_v2": "DaVinci/elonezet_kep_hang_v2.mp4",
+  "savok_v2": [
+   [
+    "R1",
+    "helicopter hovering, main rotor"
+   ],
+   [
+    "R2",
+    "the engine coughs, first fault"
+   ],
+   [
+    "R3",
+    "street space"
+   ],
+   [
+    "R4",
+    "rising whine (spin-in)"
+   ],
+   [
+    "R5",
+    "falling approach"
+   ],
+   [
+    "R6",
+    "air pressure, glass rattling on the building"
+   ],
+   [
+    "R7",
+    "coffee grinder, loud"
+   ],
+   [
+    "R8",
+    "the rattling of the beans in the hopper"
+   ],
+   [
+    "R9",
+    "espresso pump hum"
+   ],
+   [
+    "R10",
+    "coffee flows into the cup"
+   ],
+   [
+    "R11",
+    "tension riser (Mixkit 2719)"
+   ]
+  ],
+  "mix_v4": "DaVinci/mix_ellenorzo_v4.wav",
+  "elonezet_v4": "DaVinci/elonezet_kep_hang_v4.mp4"
+ },
+ "hang_epites": [
+  [
+   "1. Sound plan",
+   "Per the sound-designer skill: 5 palette elements (rotor/turbine, mechanical emergency, grinder, coffee machine, street space), 1 motif (the sound of the accelerating rotation turns from rotor into grinder), 4 scenes, 10 layers with time, level, fade; transitions (bridge sound, hard cut, cut in the middle of grinding) and the deliberate silence (7.88–8.00 s, 3 frames)."
+  ],
+  [
+   "2. Free check",
+   "A static check of the plan before generation: hierarchy, simultaneous loud layers, silence, frame accuracy of the grinder's entry (anchor)."
+  ],
+  [
+   "3. Cost and approval",
+   "A credit estimate before generation (about 812 credits, capped), with Endre's approval; ElevenLabs sound-generation, and „no music, no speech” at the end of the prompt."
+  ],
+  [
+   "4. Generation",
+   "10 layers into separate files; the loudly entering layers (grinder, pump, trickle) were requested longer, so that the start of the file can be cut off."
+  ],
+  [
+   "5. Measurement",
+   "The volume envelope of every file every 0.5 s and the entry time. Three faults turned up: the pump was only a moment of noise, the trickle and the falling approach went quiet, the whine weakened at the end."
+  ],
+  [
+   "6. Regeneration and repair",
+   "5 layers again (about 410 credits); I reversed the falling approach, and raised the whine and the trickle with the envelope. Old files kept (hang/hang/elozo)."
+  ],
+  [
+   "7. Mixing",
+   "Cutting layer by layer, level, fade, delay into place; summing; master compressor; linear gain toward −16 LUFS (+4.4 dB); limiter −1.5 dB."
+  ],
+  [
+   "8. Measuring the timing",
+   "On the finished mix: the grinder enters on the 8.00 s (192nd) frame, with 3 frames of digital silence before it; it cuts in the middle of grinding at 9.5 s; the mix length is 12.000 s."
+  ],
+  [
+   "9. Endre's feedback and v2",
+   "The generated helicopter sound was not scary and realistic enough. I looked for ready-made recordings (see Sound library). v2: real recordings are the base (R1 rotor: Mixkit 2700; R5 approach: Mixkit 2704; new R11 riser: Mixkit 2719), with the generated layers built on top (coughing engine, whine, air pressure, coffee sounds)."
+  ],
+  [
+   "10. Further feedback (v3)",
+   "Endre: the sound of the coffee machine's flow is not good either, the grinder also needs to be real; the grinder should reach into the crash and the rotor noise, with a continuous transition, at the same loudness; the helicopter should grow ominously loud with ever worse noises in it; at the very beginning the street noise should dominate, and the helicopter should blend into it."
+  ],
+  [
+   "11. Real coffee sounds",
+   "Bigsoundbank (CC0): coffee grinder (2539) and Nespresso coffee machine (3047–3050, of which 3050 is needed); Mixkit: water trickling into a mug (1310). The generated grinder, pump and trickle were dropped."
+  ],
+  [
+   "12. Aligning the transition by measurement",
+   "The grinder fades in from 8.2 s (equal-power curve, 1.2 s), and the helicopter layers still decay under it after the cut. I adjusted the grinder level until the loudness before and after the cut matched (−14.3 / −14.5 dB)."
+  ],
+  [
+   "13. Escalation and street noise",
+   "New, ever worse noise layers (engine noise R12, alarm R13, ElevenLabs, 190 credits); the helicopter bed starts at −26 dB at the very beginning and reaches full level at the end; real street noise (Mixkit 375) dominates at the start, later the helicopter overpowers it; compressor off."
+  ],
+  [
+   "14. HOOK: +1 s (v4)",
+   "Endre's new opening image: a street scene, the filmer is shooting his girlfriend, then whips the camera up to the helicopter. The film is 13 s, every time +1 s; the street noise plays from 0, the helicopter starts to fade in at 0.6 s."
+  ],
+  [
+   "15. DaVinci package (v4)",
+   "An animatic from the storyboard images (with S0), 12 separate sound layers in 13 s WAVs, an FCPXML on separate tracks, a preview with picture."
+  ]
+ ],
+ "previz": {
+  "davinci_megj": "The Edit page of DaVinci Resolve: project ORLES_minifilm, timeline ORLES_previz_v7 (the woman in the reference pose, previz with smoke), V1 the previz animatic, A1–A12 the separate sound layers. Claude did the build by controlling Resolve.",
+  "klipek": [
+   [
+    "S0",
+    "HOOK street scene, the camera whips up to the helicopter (3 s rendered, 1 s used)"
+   ],
+   [
+    "S1",
+    "the helicopter hovers, then tips and starts to smoke (3.5 s)"
+   ],
+   [
+    "S2",
+    "it spins in tilted horizontally, falls toward the camera with a smoke plume (5.5 s)"
+   ]
+  ],
+  "lepesek": [
+   [
+    "1. Scene",
+    "Blender 4.5, a simple city (buildings, tree, lamp), sky, sun; the helicopter from several parts; the woman a slim, body-hugging-dress mannequin"
+   ],
+   [
+    "2. Motion",
+    "a single motion function drives the storyboard stills and the previz key frames: it hovers until 0.8 s, then a horizontal tilting spin, tumbling only at the end"
+   ],
+   [
+    "3. Camera",
+    "28 mm (S0, S1) and 50 mm (S2); follows the machine with a delay and catches up at the end; shaking toward the end; in S0 handheld shake and a whip-up"
+   ],
+   [
+    "4. Smoke",
+    "the fault starts at 0.8 s: a dark puff of smoke every two frames, which grows, drifts upward and disappears; scaled with distance so that it is visible from afar; intensifying"
+   ],
+   [
+    "5. Render",
+    "without outlines (Kling would copy the lines too), 1280×720, 24 fps; per-frame data (the machine's position, distance, camera) in JSON for the automatic comparison"
+   ],
+   [
+    "6. Assembly",
+    "S0 1 s + S1 3 s + S2 5 s + S3/S4 storyboard 4 s = a 13 s animatic, with the v4 sound; the DaVinci timeline from an FCPXML"
+   ]
+  ],
+  "gate": "PASSED, with no critical errors (GATE_REPORT.md). An important suggestion: the motion of S3/S4 is not pre-rendered; the woman intentionally does not return (Endre's decision)."
+ },
+ "generalasok": {
+  "megj": "Every generation (key frame, video) appears here: start and end image, model, length, cost and the actual time. Nothing has been made yet, the rows are the plan.",
+  "sorok": [
+   {
+    "id": "E1",
+    "snitt": "–",
+    "mit": "Key frames/elements: helicopter, woman (face + clothes), building, grinder, cup",
+    "modell": "nano-banana (fal.ai)",
+    "kezdo": "",
+    "zaro": "",
+    "hossz": "5 images",
+    "koltseg_terv": 0.25,
+    "allapot": "kesz",
+    "idő_mp": 132,
+    "koltseg_valos": 0.5,
+    "megj": "the woman: ~28 years old, slim, in a body-hugging dress, attractive and good-looking; the pose is based on the reference image, but the woman is NOT the reference person: a different face, hair, look; she smiles at the camera · 2 rounds done (10 images, 133 s); the 2nd round in a cinematic style, S3/S4 very good, S1 good, S0 good, S2 partly (smoke from a building below)"
+   },
+   {
+    "id": "G0",
+    "snitt": "S0",
+    "mit": "HOOK: the woman in the phone, the whip-up to the helicopter",
+    "modell": "Kling O3 edit (video-to-video), Pro",
+    "kezdo": "kulcsok/1080/S0_a.png",
+    "zaro": "kulcsok/jovahagyasra/S0_c.png",
+    "hossz": "3.0 s (1920×1080, 24 fps), about 1.0 s is needed in the film",
+    "koltseg_terv": 0.64,
+    "allapot": "kesz",
+    "idő_mp": 307,
+    "koltseg_valos": 0.65,
+    "megj": "Kling O3 Pro video edit on the 1080p previz (S0_previz.mp4), references: S0_a, S0_b, S0_c, helicopter view. File: generalt/S0_o3pro_1080.mp4. Endre checks: it follows the previz's tempo and layout (whip between 0.4–0.6 s, the machine in the centre, tree on the left, lamp on the right, no smoke); the machine is blurry when small and reddish at the end. The cost is an estimate at list price (3.04 s × $0.168 × 1.27)."
+   },
+   {
+    "id": "G1",
+    "snitt": "S1",
+    "mit": "the helicopter hovers, tips, starts to smoke",
+    "modell": "Kling O3 Pro edit (1080p)",
+    "kezdo": "kulcsok/jovahagyasra/S1_a.png",
+    "zaro": "kulcsok/jovahagyasra/S1_d.png",
+    "hossz": "3.375 s, 1920×1080",
+    "koltseg_terv": 0.56,
+    "allapot": "kesz",
+    "idő_mp": 358,
+    "koltseg_valos": 1.26,
+    "megj": "2 attempts: Standard (720p, $0.54, 140 s, error: my choice of model) then Pro (1080p, $0.72, 218 s). File: generalt/S1_o3pro_1080.mp4. On the Pro version: the machine stays intact, the tilt and spin follow the previz, no smoke at the start; flaw: at 0.8 s the smoke is already big (barely any in the previz), the building/tree layout is not exactly the previz's."
+   },
+   {
+    "id": "G2",
+    "snitt": "S2",
+    "mit": "spin-in and fall with a smoke plume, extreme close-up at the end",
+    "modell": "Kling 3.0 Pro image-to-video (1080p)",
+    "kezdo": "generalt/S1_utolso_kocka.png",
+    "zaro": "kulcsok/jovahagyasra/S2_d.png",
+    "hossz": "5.04 s, 1920×1080",
+    "koltseg_terv": 1.17,
+    "allapot": "kesz",
+    "idő_mp": 161,
+    "koltseg_valos": 1.5899999999999999,
+    "megj": "Endre's decision: the crash must not be left out; I regenerated the whole S2 as a 5 s i2v: the start image is the cut last frame of S1, the end image is the extreme close-up fuselage (S2_d). File: generalt/S2_pro3_crash.mp4. Result: the machine falls toward the camera, getting bigger, the smoke grows, the end is the extreme close-up fuselage. (The earlier Standard 720p attempt, $0.88, was discarded.)"
+   },
+   {
+    "id": "G3",
+    "snitt": "S3",
+    "mit": "the coffee grinder's bean hopper, vibrating beans (we cut in the middle of grinding)",
+    "modell": "Kling 3.0 Pro image-to-video",
+    "kezdo": "kulcsok/1080/S3_a.png",
+    "zaro": "kulcsok/1080/S3_b.png",
+    "hossz": "3.04 s, 1920×1080",
+    "koltseg_terv": 0.43,
+    "allapot": "kesz",
+    "idő_mp": 160,
+    "koltseg_valos": 0.43,
+    "megj": "Kling 3.0 Pro i2v; file: generalt/S3_pro3_1.mp4; 1.5 s is needed in the film."
+   },
+   {
+    "id": "G4",
+    "snitt": "S4",
+    "mit": "coffee flows into the cup (extreme close-up, at the cup line)",
+    "modell": "Kling 3.0 Pro image-to-video",
+    "kezdo": "kulcsok/jovahagyasra/S4_b.png",
+    "zaro": "",
+    "hossz": "3.04 s, 1904×1088",
+    "koltseg_terv": 0.43,
+    "allapot": "kesz",
+    "idő_mp": 162,
+    "koltseg_valos": 0.43,
+    "megj": "Kling 3.0 Pro i2v, start image only (S4_b with the woman); file: generalt/S4_pro3_1.mp4; 2.5 s is needed in the film. The image is 1904×1088, I fit it to 1920×1080 when cutting."
+   }
+  ]
+ },
+ "poz_referencia": {
+  "kep": "kepek/poz_referencia.png",
+  "megj": "The pose reference chosen by Endre: facing the camera, weight on one leg, the other leg stretched out, hip pushed out, one hand on the hip, the other loose, head tilted. NOTE: only the POSE is the model; the woman in the film is not this person (a different face, hair, clothes, look)."
+ },
+ "alapkepek": {
+  "megj": "Key frames from the first frame of the previz (nano-banana/edit, fal.ai). Round 1: «preserve the composition» → the model kept the simplicity of the mockup as well. Round 2 (cinematic): the previz is only a layout sketch, the model redraws the image entirely with rich, real detail and a cinematic style (bluish lighting, 35 mm grain, depth of field, fog, halation light). One image ≈$0.05 incl. VAT.",
+  "sorok": [
+   {
+    "id": "S0",
+    "nev": "the woman in the street (HOOK start image)",
+    "megj": "right direction, but she took over the pose only halfway: the leg does not stretch out enough, the background stayed the mockup street (simple cars)",
+    "ertek": "partly good",
+    "mp": 11.1,
+    "be": "alap_be/S0.png",
+    "ki": "alapkepek/S0_alapkep.png",
+    "filmes": "alapkepek/S0_alapkep_filmes.png",
+    "filmes_mp": 11.8,
+    "filmes_ertek": "good",
+    "filmes_megj": "cinematic: bluish tone, grainy, a rich street (cars, pedestrians, shop windows, tram wire); the pose approaches the reference (hip pushed out, hand on the hip, legs apart). Still to check: the face and the leg extension",
+    "vegleges": "alapkepek/S0_alapkep_filmes.png",
+    "vegleges_megj": "round 2"
+   },
+   {
+    "id": "S1",
+    "nev": "helicopter in the city canyon",
+    "megj": "the composition drifted: the tree is too big, there are two helicopters in the image",
+    "ertek": "must be redone",
+    "mp": 10.2,
+    "be": "alap_be/S1.png",
+    "ki": "alapkepek/S1_alapkep.png",
+    "filmes": "alapkepek/S1_alapkep_filmes.png",
+    "filmes_mp": 11.9,
+    "filmes_ertek": "good",
+    "filmes_megj": "one helicopter, real glass skyscrapers, bluish fog, the lamp and the branches; the machine is small, as in the previz",
+    "vegleges": "alapkepek/S1_alapkep_filmes.png",
+    "vegleges_megj": "round 2"
+   },
+   {
+    "id": "S2",
+    "nev": "spinning, smoking helicopter",
+    "megj": "two helicopters, smoke also comes from a building, the machine is small: it does not show what the previz does",
+    "ertek": "must be redone",
+    "mp": 16.1,
+    "be": "alap_be/S2.png",
+    "ki": "alapkepek/S2_alapkep.png",
+    "filmes": "alapkepek/S2_alapkep_filmes.png",
+    "filmes_mp": 13.5,
+    "filmes_ertek": "partly good",
+    "filmes_megj": "the helicopter and the smoke plume are cinematic, but smoke also comes from a building below, and the machine is smaller than in the previz (there it is close to the camera)",
+    "vegleges": "alapkepek/S2_alapkep_filmes_b.png",
+    "vegleges_megj": "round 3 (regenerated: smoke only from the helicopter, the machine closer)"
+   },
+   {
+    "id": "S3",
+    "nev": "the grinder's bean hopper (the start image of S3)",
+    "megj": "good: transparent plastic, scratches, beans; the outlines are gone",
+    "ertek": "good",
+    "mp": 11.9,
+    "be": "alap_be/S3.png",
+    "ki": "alapkepek/S3_alapkep.png",
+    "filmes": "alapkepek/S3_alapkep_filmes.png",
+    "filmes_mp": 20.7,
+    "filmes_ertek": "very good",
+    "filmes_megj": "transparent plastic, scratches, shiny beans, bluish rim light, a blurred café in the background",
+    "vegleges": "alapkepek/S3_alapkep_filmes_kozel.png",
+    "vegleges_megj": "round 2, cropped to the planned close-up (the beans + the right edge of the hopper), Endre's idea"
+   },
+   {
+    "id": "S4",
+    "nev": "coffee flows into the cup (the start image of S4)",
+    "megj": "good: two thin streams at the cup's rim, the camera at the rim line",
+    "ertek": "good",
+    "mp": 12.4,
+    "be": "alap_be/S4.png",
+    "ki": "alapkepek/S4_alapkep.png",
+    "filmes": "alapkepek/S4_alapkep_filmes.png",
+    "filmes_mp": 13.0,
+    "filmes_ertek": "very good",
+    "filmes_megj": "two thin coffee streams, foamy crema, steam, a blue background, a warm highlight on the coffee",
+    "vegleges": "alapkepek/S4_alapkep_filmes.png",
+    "vegleges_megj": "round 2"
+   }
+  ],
+  "karakterlap": {
+   "kep": "kepek/helikopter_karakterlap_v3.png",
+   "allapot": "AWAITING APPROVAL (v3)",
+   "kepek": [
+    {
+     "kep": "kepek/helikopter6/1_elol_harmad.png",
+     "cim": "from the front, three-quarter, slightly from below"
+    },
+    {
+     "kep": "kepek/helikopter6/2_oldalnezet.png",
+     "cim": "side view, the whole machine"
+    },
+    {
+     "kep": "kepek/helikopter6/3_hatul_harmad.png",
+     "cim": "from behind, three-quarter (tail, stabilizer, tail rotor)"
+    },
+    {
+     "kep": "kepek/helikopter6/4_alulrol.png",
+     "cim": "from below (belly, skids, rotor disc)"
+    },
+    {
+     "kep": "kepek/helikopter6/5_kabin_reszlet.png",
+     "cim": "cabin detail (glass dome, seats, handle)"
+    },
+    {
+     "kep": "kepek/helikopter6/6_rotorfej_reszlet.png",
+     "cim": "rotor head and engine cowling detail (blade joints, air intakes, exhaust)"
+    }
+   ],
+   "megj": "Helicopter character sheet v3: six separate images of a real, living light helicopter (Airbus H125 style), with a great deal of detail: blade joints and rotor head, air intakes, exhaust, door hinges and handles, lights, skids, wear marks, a full tail with the tail rotor. Colours: white body, orange belly and orange tail (the earlier colours stayed). The six images stand apart, they do not overlap. NOTE: the machine's shape follows the real type, so it differs from the previz mannequin; motion, size and pose still come from the previz, the look from this sheet. In the third view (from behind) the orange part is proportionally larger than in the others; I will unify it on request."
+  }
+ },
+ "kulcskepek": {
+  "megj": "Key frames AWAITING APPROVAL: I went back to the cinematic versions that look like real footage (v3, v6, v7), because v8 was sterile, a Blender translation. The machine's pose matches the previz less on these (especially S2_b, S2_c, S1_c); these are in the comments. Original resolution 1344×768, upscaling only after approval.",
+  "snittek": [
+   {
+    "id": "S0",
+    "nev": "HOOK: the woman in the phone, the whip-up to the helicopter",
+    "kepek": [
+     {
+      "id": "S0_a",
+      "cim": "start",
+      "t": "0.0 s",
+      "kep": "kulcsok/1080/S0_a.png",
+      "megj": "the woman in the reference pose; the situation matches",
+      "previz": "kulcs_previz/S0_a.png"
+     },
+     {
+      "id": "S0_b",
+      "cim": "middle",
+      "t": "0.5 s",
+      "kep": "kulcsok/1080/S0_b.png",
+      "megj": "the whip-up: the woman slips out, the helicopter appears",
+      "previz": "kulcs_previz/S0_b.png"
+     },
+     {
+      "id": "S0_c",
+      "cim": "end",
+      "t": "0.95 s",
+      "kep": "kulcsok/jovahagyasra/S0_c.png",
+      "megj": "an older cinematic image (v3): the machine is small and far away, no smoke; the machine here is not yet the real type (small, not visible)",
+      "previz": "kulcs_previz/S0_c.png"
+     }
+    ]
+   },
+   {
+    "id": "S1",
+    "nev": "the helicopter hovers, tips, starts to smoke",
+    "kepek": [
+     {
+      "id": "S12_kezdo",
+      "cim": "start image of the continuous clip",
+      "t": "1.0 s",
+      "previz": "kulcs_previz/S1_a.png",
+      "kep": "kulcsok/jovahagyasra/S12_kezdo_S0_utolso.png",
+      "megj": "The last frame of S0 (00:00:00:23): the machine hovers small in the fog, tree on the left, lamp on the right. The continuous 8 s clip starts from here, down to the crash."
+     },
+     {
+      "id": "S1_a",
+      "cim": "start",
+      "t": "1.0 s",
+      "kep": "kulcsok/jovahagyasra/S1_a.png",
+      "megj": "cinematic (v6): the real machine from the front, no smoke; the machine is bigger than in the previz",
+      "previz": "kulcs_previz/S1_a.png"
+     },
+     {
+      "id": "S1_b",
+      "cim": "middle 1",
+      "t": "2.2 s",
+      "kep": "kulcsok/jovahagyasra/S1_b.png",
+      "megj": "cinematic (v6): the first thin smoke streak, the machine in the centre",
+      "previz": "kulcs_previz/S1_b.png"
+     },
+     {
+      "id": "S1_c",
+      "cim": "middle 2",
+      "t": "3.4 s",
+      "kep": "kulcsok/jovahagyasra/S1_c.png",
+      "megj": "cinematic (v7): from the side, a smoke streak behind it to the left; the smoke direction differs from the previz",
+      "previz": "kulcs_previz/S1_c.png"
+     },
+     {
+      "id": "S1_d",
+      "cim": "end",
+      "t": "4.3 s",
+      "kep": "kulcsok/jovahagyasra/S1_d.png",
+      "megj": "cinematic (v6): the machine from the front, bigger smoke above it",
+      "previz": "kulcs_previz/S1_d.png"
+     },
+     {
+      "id": "M7_a",
+      "cim": "middle key frame (M), a: smaller machine",
+      "t": "~5.0 s (previz 4th s)",
+      "previz": "kulcs_previz/M_previz_t4.png",
+      "kep": "kulcsok/jovahagyasra/M7_a.png",
+      "megj": "The background is that of the start image (tree, towers, lamp, fog unchanged), only the machine and the smoke were moved over. The machine is smaller, on the right next to the lamp. AWAITING APPROVAL."
+     },
+     {
+      "id": "M7_b",
+      "cim": "middle key frame (M), b: bigger machine (recommended)",
+      "t": "~5.0 s (previz 4th s)",
+      "previz": "kulcs_previz/M_previz_t4.png",
+      "kep": "kulcsok/jovahagyasra/M7_b.png",
+      "megj": "The background is that of the start image (tree, towers, lamp, fog unchanged), only the machine and the smoke were moved over. The machine is bigger, closer to the previz's 4th second. AWAITING APPROVAL."
+     }
+    ]
+   },
+   {
+    "id": "S2",
+    "nev": "spin-in and fall with a smoke plume",
+    "kepek": [
+     {
+      "id": "S2_a",
+      "cim": "start",
+      "t": "4.0 s",
+      "kep": "kulcsok/jovahagyasra/S2_a.png",
+      "megj": "cinematic (v6): from the front and below, the smoke column above it",
+      "previz": "kulcs_previz/S2_a.png"
+     },
+     {
+      "id": "S2_b",
+      "cim": "middle 1",
+      "t": "6.0 s",
+      "kep": "kulcsok/jovahagyasra/S2_b.png",
+      "megj": "cinematic (v6): from the side, the tail upper left; in the previz the machine is seen from the front-below (a deviation)",
+      "previz": "kulcs_previz/S2_b.png"
+     },
+     {
+      "id": "S2_c",
+      "cim": "middle 2",
+      "t": "7.5 s",
+      "kep": "kulcsok/jovahagyasra/S2_c.png",
+      "megj": "real machine from below, tail upper right, nose lower left, the rotor diagonal; big smoke upper left behind it (v9)",
+      "previz": "kulcs_previz/S2_c.png"
+     },
+     {
+      "id": "S2_d",
+      "cim": "end (foggy, zoomed in)",
+      "t": "9.0 s",
+      "kep": "kulcsok/jovahagyasra/S2_d_zoom.png",
+      "megj": "The same foggy end image, matched to the previz's extreme close-up crop: the fuselage fills the frame, orange band, windows, skid, rotor head. No new generation, only cropping and enlarging; the sharp upscale after your approval.",
+      "previz": "kulcs_previz/S2_d.png"
+     }
+    ]
+   },
+   {
+    "id": "S3",
+    "nev": "the coffee grinder's bean hopper (we cut in the middle of grinding)",
+    "kepek": [
+     {
+      "id": "S3_a",
+      "cim": "start",
+      "t": "9.0 s",
+      "kep": "kulcsok/1080/S3_a.png",
+      "megj": "the close-up: beans + the right edge of the hopper (by cropping)",
+      "previz": "kulcs_previz/S3_a.png"
+     },
+     {
+      "id": "S3_b",
+      "cim": "end",
+      "t": "10.5 s",
+      "kep": "kulcsok/1080/S3_b.png",
+      "megj": "the beans have moved",
+      "previz": "kulcs_previz/S3_b.png"
+     }
+    ]
+   },
+   {
+    "id": "S4",
+    "nev": "the coffee flows into the cup",
+    "kepek": [
+     {
+      "id": "S4_b",
+      "cim": "Start image (the only image)",
+      "t": "13.0 s",
+      "kep": "kulcsok/jovahagyasra/S4_b.png",
+      "megj": "the cup, in the background a blurred woman (approved)",
+      "previz": "kulcs_previz/S4_b.png"
+     }
+    ]
+   }
+  ],
+  "megj_modszer": "Method: input = the previz frame + the helicopter's character sheet (without a style reference, because it pushed the composition through); the prompt states the place, tilt, nose and tail direction and the smoke level; I put every image next to the previz."
+ },
+ "ido_naplo": [
+  {
+   "mit": "Previz (Blender) 1080p re-render: S0",
+   "perc": 0.8,
+   "megj": "48 s, free"
+  },
+  {
+   "mit": "Previz (Blender) 1080p re-render: S1",
+   "perc": 0.9,
+   "megj": "55 s, free"
+  },
+  {
+   "mit": "Previz (Blender) 1080p re-render: S2",
+   "perc": 1.9,
+   "megj": "112 s, free"
+  },
+  {
+   "mit": "S1 video again (Pro, 1080p)",
+   "perc": 3.6,
+   "megj": "218 s"
+  },
+  {
+   "mit": "S3 and S4 video generation (in parallel)",
+   "perc": 2.7,
+   "megj": "160 and 162 s"
+  },
+  {
+   "mit": "S2 crash generation (Kling 3.0 Pro, 5 s)",
+   "perc": 2.7,
+   "megj": "161 s"
+  },
+  {
+   "mit": "S1 video generation (Kling O3 Standard)",
+   "perc": 2.3,
+   "megj": "140 s"
+  },
+  {
+   "mit": "S0 video generation (Kling O3 Pro)",
+   "perc": 5.1,
+   "megj": "307 s"
+  },
+  {
+   "mit": "Key frame generation: all rounds (v1–v10, character sheet, helicopter-pose tests, crash), only the fal.ai machine run time",
+   "perc": 25.7,
+   "megj": "without hands-on work, checking and waiting; on the Process tab step 9 totals about 64+ minutes (the key frames took much longer with the redos)"
+  },
+  {
+   "mit": "DaVinci cut with sound: assembling the sequence, importing, saving, preview",
+   "perc": 3.8,
+   "megj": "from 01:43:31 to 01:47:20 (of which 2.7 minutes the S2 generation was running meanwhile); the active cutting is about 1.5 minutes"
+  },
+  {
+   "mit": "S12 generation (8 s)",
+   "perc": 2.4,
+   "megj": "143 s"
+  },
+  {
+   "mit": "A+B clip generation (in parallel)",
+   "perc": 2.1,
+   "megj": "127 s"
+  },
+  {
+   "mit": "v3 cut: joining A+B with shake, with sound, DaVinci import (ORLES_v10_AB)",
+   "perc": 3.5,
+   "megj": "from 02:24 to 02:28"
+  },
+  {
+   "mit": "Middle key frame (M) experiments M1–M7: background swap, image swap, end-frame zoom crop (machine run + checking)",
+   "perc": 14,
+   "megj": "estimated, between 02:07 and 02:22; 7 rounds, fal.ai run time about 2.5 minutes"
+  },
+  {
+   "mit": "S4 fading with ffmpeg (3 strengths, fixing the purple error), preview, DaVinci import",
+   "perc": 7,
+   "megj": "estimated, 02:28–02:35; without new generation"
+  },
+  {
+   "mit": "Fog veil on the S12 clip (2 rounds), final cut v6, DaVinci import (ORLES_v13_vegleges)",
+   "perc": 6,
+   "megj": "estimated, 02:35–02:38"
+  }
+ ]
+}
