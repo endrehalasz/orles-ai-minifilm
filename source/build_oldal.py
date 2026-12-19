@@ -162,7 +162,6 @@ JV = P.get('javitas', {})
 jv_html = ''
 if JV:
     jv_html = "<h3>" + e(JV['cim']) + "</h3><p>" + e(JV['bevezeto']) + "</p>"
-    jv_html += "<video controls src='" + JV['video'] + "' style='max-width:720px;width:100%'></video><p class=mut>" + e(JV['video_megj']) + " <a href='" + JV['video_eredeti'] + "' target=_blank>Az eredeti film (v6)</a></p>"
     for c, t, k, m in JV['szakaszok']:
         jv_html += "<h3>" + e(c) + "</h3><p>" + e(t) + "</p>" + (("<a href='" + k + "' target=_blank><img src='" + k + "' style='max-width:1200px;width:100%;border:1px solid #444'></a>") if k else "") + "<p class=mut>" + e(m) + "</p>"
 

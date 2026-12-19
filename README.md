@@ -4,7 +4,7 @@ A test of how far a Blender previz (plus a storyboard) can reduce the number of 
 
 **Live page:** open `index.html` (GitHub Pages) – the full production log: process, shot plan, storyboard, sound, previz, base images, key frames, generations, costs and time.
 
-- `ORLES_current.mp4` – the current, fixed film (v14: 13 s, 1080p, 24 fps, with sound); `ORLES_VEGLEGES_v6.mp4` – the original v6 cut
+- `ORLES_current.mp4` – the current, fixed film (v15: 13 s, 1080p, 24 fps, with sound); `ORLES_VEGLEGES_v6.mp4` – the original v6 cut
 - Tab "Post-fix" on the page: sound, rotor (LTX-2.3 video inpaint) and tree canopy fixes made after v6, with before/after images
 - `generalt/` – the generated video clips (Kling) and helper frames
 - `kulcsok/`, `alapkepek/`, `kulcs_previz/` – approved key frames, base images, previz frames
