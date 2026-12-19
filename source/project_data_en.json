@@ -155,7 +155,7 @@
    "usd": 0.0
   },
   {
-   "n": "+",
+   "n": "14",
    "nev": "Build the tracking page (Process, Idea, Plan, Storyboard, Sound, Cost)",
    "all": "kesz",
    "megj": "continuously maintained",
@@ -163,10 +163,10 @@
    "usd": 0.0
   },
   {
-   "n": "+",
-   "nev": "Post-fix: sound, rotor, tree canopy (fog next)",
+   "n": "15",
+   "nev": "Post-fix: sound, rotor, tree canopy, fog, focus slip, shake",
    "all": "folyamatban",
-   "megj": "3 LTX runs; new film: ORLES_current.mp4",
+   "megj": "3 LTX runs + ffmpeg; new film: ORLES_current.mp4 (v16)",
    "ido_p": 65,
    "usd": 0.18
   }
@@ -416,7 +416,7 @@
   {
    "d": "2026-12-19",
    "cim": "Post-fix (v14): sound, rotor, tree",
-   "szoveg": "Endre flagged three problems on the finished film: (1) the helicopter sound must be present from the very start, with a character similar to the clicky sound after ignition, and a strong small explosion at ignition; (2) the rotor does not spin between 0:13 and 2:04; (3) the tree canopy washes out in the fog. Solution: sound: new layers (R14 early rotor, R15 early engine clatter, R16 explosion) on separate tracks in DaVinci; rotor: LTX-2.3 video inpaint with a mask, only the rotor area, 3 runs (after fixing mask position and colour matching); tree: foliage-masked brightness hold. The fog-veil adjustment (1:00-1:23) is next, then the final film. New film: ORLES_current.mp4 (v15). Cost +$0.18, time about 40 minutes (estimated). At Endre's request a tiny camera shake was added over 0:13-2:04 (eased in and out) so the edge of the rotor fix is not visible. Then: (a) a tiny camera shake over the whole frame for 0:13-2:04; (b) an iPhone-style momentary focus slip on the fixed section so the rotor-fix edge is not visible; (c) fog-veil adjustment so the fog does not \"disperse\" between 1:00 and 1:23. New film: ORLES_current.mp4 (v15). Free, ffmpeg. DaVinci: ORLES_v20_kod_fokusz."
+   "szoveg": "Endre flagged three problems on the finished film: (1) the helicopter sound must be present from the very start, with a character similar to the clicky sound after ignition, and a strong small explosion at ignition; (2) the rotor does not spin between 0:13 and 2:04; (3) the tree canopy washes out in the fog. Solution: sound: new layers (R14 early rotor, R15 early engine clatter, R16 explosion) on separate tracks in DaVinci; rotor: LTX-2.3 video inpaint with a mask, only the rotor area, 3 runs (after fixing mask position and colour matching); tree: foliage-masked brightness hold. The fog-veil adjustment (1:00-1:23) is next, then the final film. New film: ORLES_current.mp4 (v16). Cost +$0.18, time about 40 minutes (estimated). At Endre's request a tiny camera shake was added over 0:13-2:04 (eased in and out) so the edge of the rotor fix is not visible. Then: (a) a tiny camera shake over the whole frame for 0:13-2:04; (b) an iPhone-style momentary focus slip on the fixed section so the rotor-fix edge is not visible; (c) fog-veil adjustment so the fog does not \"disperse\" between 1:00 and 1:23. New film: ORLES_current.mp4 (v16). Free, ffmpeg. DaVinci: ORLES_v20_kod_fokusz. At Endre's request sharpness only returns by 2:07 (a longer focus slip)."
   }
  ],
  "snittek": [
@@ -2612,11 +2612,11 @@
   }
  ],
  "javitas": {
-  "cim": "Post-fix (v15): sound, rotor, tree canopy",
-  "bevezeto": "After the finished film (v6), Endre flagged three problems and then asked for further refinements. Each was fixed separately and surgically; the rest of the film is untouched. Current film: v15 (top of the page).",
+  "cim": "Post-fix (v16): sound, rotor, tree canopy",
+  "bevezeto": "After the finished film (v6), Endre flagged three problems and then asked for further refinements. Each was fixed separately and surgically; the rest of the film is untouched. Current film: v16 (top of the page).",
   "video": "ORLES_current.mp4",
   "video_eredeti": "ORLES_VEGLEGES_v6.mp4",
-  "video_megj": "The video at the top of the page is the current, fixed version (v15). The original v6 is still available. The final film replaces it when all fixes are done.",
+  "video_megj": "The video at the top of the page is the current, fixed version (v16). The original v6 is still available. The final film replaces it when all fixes are done.",
   "szakaszok": [
    [
     "1. Sound: the helicopter is audible from the very start",
@@ -2650,7 +2650,7 @@
    ],
    [
     "5. iPhone-style focus slip so the rotor-fix edge is not visible",
-    "Since we imitate an iPhone shot, the fixed section has a momentary focus slip: the picture quickly goes soft (peaking around 0:26) and then refocuses with a small overshoot (around 0:44). The blur curve: 0:13 0, 0:20 5, 0:26 8, 0:32 7, 0:40 1, 0:44 3, 0:48 0.5, 0:52 0 (gaussian blur, sigma). Together with the shake this hides the rotor-fix edge. Free, ffmpeg.",
+    "Since we imitate an iPhone shot, the fixed section has a momentary focus slip: the picture quickly goes soft (from 0:13, peaking around 0:26), stays soft, and sharpness only returns by 2:07 (frame 55). The blur curve (gaussian blur, sigma): 0:13 0, 0:20 5, 0:26 8, 0:34 7, 1:20 6, 2:01 5, 2:04 2.5, 2:07 0. Together with the shake this hides the rotor-fix edge. Free, ffmpeg.",
     "kepek/javitas_kod_fokusz.png",
     "Frames 16, 24, 32, 44: before the fog and focus fix on top, after below."
    ],
