@@ -155,6 +155,15 @@ hang_html = f"""<h3>Listen</h3><p>The sound is part of the finished film (13 s, 
 <h3>Measurement <small>(on the v4 mix)</small></h3><table><tr><th>What</th><th>Measured</th><th>Expected</th><th></th></tr>{mer}</table><p class=mut>{e(P["hang_megj"])}</p><h3>Layers <small>(English generation prompts for ElevenLabs where applicable)</small></h3>
 <table><tr><th>#</th><th>Name</th><th>s</th><th>dB</th><th>Palette</th><th>Prompt</th></tr>{mr}</table>"""
 
+
+JV = P.get('javitas', {})
+jv_html = ''
+if JV:
+    jv_html = "<h3>" + e(JV['cim']) + "</h3><p>" + e(JV['bevezeto']) + "</p>"
+    jv_html += "<video controls src='" + JV['video'] + "' style='max-width:720px;width:100%'></video><p class=mut>" + e(JV['video_megj']) + " <a href='" + JV['video_eredeti'] + "' target=_blank>The original film (v6)</a></p>"
+    for c, t, k, m in JV['szakaszok']:
+        jv_html += "<h3>" + e(c) + "</h3><p>" + e(t) + "</p>" + (("<a href='" + k + "' target=_blank><img src='" + k + "' style='max-width:1200px;width:100%;border:1px solid #444'></a>") if k else "") + "<p class=mut>" + e(m) + "</p>"
+
 CSS = """*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;background:#14161a;color:#e6e8ec}
 header{padding:20px 28px 0}h1{margin:0;font-size:26px;letter-spacing:.04em}.sub{color:#9aa3b2;margin:2px 0 14px}
 nav{display:flex;gap:4px;padding:0 28px;border-bottom:1px solid #2a2f38;position:sticky;top:0;background:#14161a;z-index:5}
@@ -177,9 +186,9 @@ function go(id){t.forEach(b=>b.classList.toggle('on',b.dataset.t==id));s.forEach
 t.forEach(b=>b.onclick=()=>go(b.dataset.t));go(location.hash.slice(1)||'folyamat')"""
 page = f"""<!DOCTYPE html><html lang=en><head><meta charset=utf-8><title>{e(P['cim'])} – production tracker</title><style>{CSS}</style></head><body>
 <header><h1>{e(P['cim'])}</h1><div class=sub>{e(P['alcim'])} · updated: {e(P['frissitve'])}</div></header>
-<div style='padding:0 28px 14px'><video controls src='ORLES_VEGLEGES_v6.mp4' style='max-width:720px;width:100%'></video><br><small class=mut>The finished film: 13 s, 1080p, 24 fps. Source code, prompts and every generated clip are in this repository.</small></div>
-<nav><button data-t=folyamat>Process</button><button data-t=otlet>Idea</button><button data-t=terv>Shot plan</button><button data-t=storyboard>Storyboard</button><button data-t=hang>Sound & timing</button><button data-t=previz>Previz</button><button data-t=alapkep>Base images</button><button data-t=kulcskep>Key frames</button><button data-t=generalas>Generation</button><button data-t=koltseg>Costs</button></nav>
-<main><section id=folyamat>{folyamat_html}</section><section id=otlet>{otlet_html}</section><section id=terv>{terv_html}</section><section id=storyboard>{storyboard_html}</section><section id=hang>{hang_html}</section><section id=previz>{previz_html}</section><section id=alapkep>{alapkep_html}</section><section id=kulcskep>{kulcskep_html}</section><section id=generalas>{generalas_html}</section><section id=koltseg>{koltseg_html}</section></main>
+<div style='padding:0 28px 14px'><video controls src='ORLES_current.mp4' style='max-width:720px;width:100%'></video><br><small class=mut>The current film (fixed version). The original v6 and every detail are on the tabs.</small></div>
+<nav><button data-t=folyamat>Process</button><button data-t=otlet>Idea</button><button data-t=terv>Shot plan</button><button data-t=storyboard>Storyboard</button><button data-t=hang>Sound & timing</button><button data-t=previz>Previz</button><button data-t=alapkep>Base images</button><button data-t=kulcskep>Key frames</button><button data-t=generalas>Generation</button><button data-t=javitas>Post-fix</button><button data-t=koltseg>Costs</button></nav>
+<main><section id=folyamat>{folyamat_html}</section><section id=otlet>{otlet_html}</section><section id=terv>{terv_html}</section><section id=storyboard>{storyboard_html}</section><section id=hang>{hang_html}</section><section id=previz>{previz_html}</section><section id=alapkep>{alapkep_html}</section><section id=kulcskep>{kulcskep_html}</section><section id=generalas>{generalas_html}</section><section id=javitas>{jv_html}</section><section id=koltseg>{koltseg_html}</section></main>
 <script>{JS}</script></body></html>"""
 open(OUT + '/index.html', 'w').write(page)
 print('done', OUT + '/index.html', 'planned total', round(terv_total, 2), 'retry', round(retry, 2))

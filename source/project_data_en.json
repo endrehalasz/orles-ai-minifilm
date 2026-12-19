@@ -1,7 +1,7 @@
 {
  "cim": "ŐRLÉS",
  "alcim": "helicopter crash → coffee grinder · 13 s · 16:9 · working title",
- "frissitve": "2026-12-18",
+ "frissitve": "2026-12-19",
  "lepesek": [
   {
    "n": 1,
@@ -161,6 +161,14 @@
    "megj": "continuously maintained",
    "ido_p": 5,
    "usd": 0.0
+  },
+  {
+   "n": "+",
+   "nev": "Post-fix: sound, rotor, tree canopy (fog next)",
+   "all": "folyamatban",
+   "megj": "3 LTX runs; new film: ORLES_current.mp4",
+   "ido_p": 40,
+   "usd": 0.18
   }
  ],
  "dontesek": [
@@ -404,6 +412,11 @@
    "d": "2026-12-19",
    "cim": "DONE: final cut (v6)",
    "szoveg": "Final film: ORLES_VEGLEGES_v6.mp4 (13.0 s, 1080p, 24 fps, 12 sound tracks). S1+S2 as two 4 s clips through the M7_b middle image, fog veil between 0:23–9:00, shake at the join and the cuts, S4 faded (strength 3). DaVinci: ORLES_v13_vegleges saved. Total cost $13.62 (list price × 1.27 VAT, an estimate, not an invoice). The measured/machine time log totals about 84.5 minutes. I exceeded the $10 budget by $3.62 (the Standard 720p mistake, regenerating the crash twice, the iterations of the middle images)."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "Post-fix (v14): sound, rotor, tree",
+   "szoveg": "Endre flagged three problems on the finished film: (1) the helicopter sound must be present from the very start, with a character similar to the clicky sound after ignition, and a strong small explosion at ignition; (2) the rotor does not spin between 0:13 and 2:04; (3) the tree canopy washes out in the fog. Solution: sound: new layers (R14 early rotor, R15 early engine clatter, R16 explosion) on separate tracks in DaVinci; rotor: LTX-2.3 video inpaint with a mask, only the rotor area, 3 runs (after fixing mask position and colour matching); tree: foliage-masked brightness hold. The fog-veil adjustment (1:00-1:23) is next, then the final film. New film: ORLES_current.mp4 (v14). Cost +$0.18, time about 40 minutes (estimated). At Endre's request a tiny camera shake was added over 0:13-2:04 (eased in and out) so the edge of the rotor fix is not visible."
   }
  ],
  "snittek": [
@@ -1833,6 +1846,27 @@
     "szolg": "fal.ai",
     "usd": 1.14,
     "ido_mp": 127
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Post-fix: rotor edit run 1 (LTX-2.3 Quality inpaint, 832×512, 49 frames; mask too low, from frame 14; an estimate at list price)",
+    "szolg": "fal.ai",
+    "usd": 0.06,
+    "ido_mp": 139
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Rotor edit run 2 (from frame 10, corrected mask, strength 0.8; an estimate at list price)",
+    "szolg": "fal.ai",
+    "usd": 0.06,
+    "ido_mp": 214
+   },
+   {
+    "d": "2026-12-19",
+    "mit": "Rotor edit run 3 (strength 0.5, clean disc; an estimate at list price)",
+    "szolg": "fal.ai",
+    "usd": 0.06,
+    "ido_mp": 24
    }
   ],
   "keret_cel": 4.0,
@@ -2555,6 +2589,60 @@
    "mit": "Fog veil on the S12 clip (2 rounds), final cut v6, DaVinci import (ORLES_v13_vegleges)",
    "perc": 6,
    "megj": "estimated, 02:35–02:38"
+  },
+  {
+   "mit": "Sound fix: early rotor, engine clatter, explosion (ffmpeg), measurement, separate tracks in DaVinci",
+   "perc": 10,
+   "megj": "estimated, 09:05-09:20"
+  },
+  {
+   "mit": "Rotor edit: mask, 3 LTX runs (machine time about 6.3 minutes), colour matching, compositing",
+   "perc": 20,
+   "megj": "estimated, 09:20-09:40"
+  },
+  {
+   "mit": "Tree canopy masked brightness hold, DaVinci imports (v14-v18)",
+   "perc": 10,
+   "megj": "estimated"
   }
- ]
+ ],
+ "javitas": {
+  "cim": "Post-fix (v14): sound, rotor, tree canopy",
+  "bevezeto": "After the finished film (v6), Endre flagged three problems. Each was fixed separately and surgically; the rest of the film is untouched. The fog-veil adjustment (1:00-1:23) is still to do.",
+  "video": "ORLES_current.mp4",
+  "video_eredeti": "ORLES_VEGLEGES_v6.mp4",
+  "video_megj": "The video at the top of the page is the current, fixed version (v14). The original v6 is still available. The final film replaces it when all fixes are done.",
+  "szakaszok": [
+   [
+    "1. Sound: the helicopter is audible from the very start",
+    "Problem: the helicopter sound came in late and very quiet, although the machine is right above the camera. Fix: the rotor layer now plays from second 0, starts quiet and swells (it is approaching). The pre-ignition sound resembles the clicky engine sound after ignition (R15), so there is no abrupt change of character. At ignition (1.78 s) a synthesized small engine explosion hits (R16, made with ffmpeg, free). New separate tracks in DaVinci: R14, R15, R16.",
+    "kepek/javitas_hang.png",
+    "Waveform of the first 4 s: original (v6) on top, fixed below. The explosion is visible at ignition."
+   ],
+   [
+    "2. Rotor: not spinning between 0:13 and 2:04",
+    "Problem: the main rotor blade was a thin, static line while the machine descends. Fix: a video editing model (fal.ai, LTX-2.3 Quality inpaint: the white mask area is regenerated, the black area is kept) regenerated only the rotor area as a fast-spinning, motion-blurred rotor disc with blade streaks. The mask follows the machine (it arrives quickly from above on frames 13-16). Fuselage, tail, background and smoke are the original. Instead of the model's greenish/pinkish colour, the disc takes its colour from the original sky (only the brightness structure was kept). It took 3 runs: the first started at frame 14 with the mask too low (the rotor stayed static at 0:11-0:19), the second had the mask in the right place but the old blade showed through faintly, the third (stronger edit) is clean.",
+    "kepek/javitas_rotor.png",
+    "Original (v6) on top, fixed below: frames 14, 18, 24, 40."
+   ],
+   [
+    "2/b. The rotor mask",
+    "The white ellipse is the regenerated area (shown as a red overlay), aligned to the rotor frame by frame (frames 13, 14, 16, 19, 22). Only this area changes.",
+    "kepek/javitas_maszk.png",
+    "The mask on the rotor: the machine arrives from above and the mask follows."
+   ],
+   [
+    "3. Tree canopy: washed out by the fog",
+    "Problem: because of the fog veil the tree canopy brightened and washed out between 0:28 and 2:04. Fix: with a mask (only the dark foliage; background, sky and fog untouched) the foliage brightness was held at the 0:24 level, then eases back into the original hazy brightness between 2:04 and 4:10. Free, ffmpeg.",
+    "kepek/javitas_fa.png",
+    "Frames 28, 48, 70: original on top, fixed below."
+   ],
+   [
+    "4. Camera shake to hide the rotor fix",
+    "To hide the edge of the rotor fix, a tiny handheld camera shake was put over the whole frame for 0:13-2:04 (about 3 pixels, with a 1.6% push-in, eased in and out). Free, ffmpeg. New film: v14.",
+    "",
+    "The fixed section, including the shake, is in the film at the top of the page."
+   ]
+  ]
+ }
 }
