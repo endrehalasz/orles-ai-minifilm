@@ -166,8 +166,8 @@
    "n": "15",
    "nev": "Post-fix: sound, rotor, tree canopy, fog, focus slip, shake",
    "all": "folyamatban",
-   "megj": "3 LTX runs + ffmpeg; new film: ORLES_current.mp4 (v17)",
-   "ido_p": 65,
+   "megj": "3 LTX runs + ffmpeg; new film: ORLES_current.mp4 (v18)",
+   "ido_p": 80,
    "usd": 0.18
   }
  ],
@@ -416,7 +416,7 @@
   {
    "d": "2026-12-19",
    "cim": "Post-fix (v14): sound, rotor, tree",
-   "szoveg": "Endre flagged three problems on the finished film: (1) the helicopter sound must be present from the very start, with a character similar to the clicky sound after ignition, and a strong small explosion at ignition; (2) the rotor does not spin between 0:13 and 2:04; (3) the tree canopy washes out in the fog. Solution: sound: new layers (R14 early rotor, R15 early engine clatter, R16 explosion) on separate tracks in DaVinci; rotor: LTX-2.3 video inpaint with a mask, only the rotor area, 3 runs (after fixing mask position and colour matching); tree: foliage-masked brightness hold. The fog-veil adjustment (1:00-1:23) is next, then the final film. New film: ORLES_current.mp4 (v17). Cost +$0.18, time about 40 minutes (estimated). At Endre's request a tiny camera shake was added over 0:13-2:04 (eased in and out) so the edge of the rotor fix is not visible. Then: (a) a tiny camera shake over the whole frame for 0:13-2:04; (b) an iPhone-style momentary focus slip on the fixed section so the rotor-fix edge is not visible; (c) fog-veil adjustment so the fog does not \"disperse\" between 1:00 and 1:23. New film: ORLES_current.mp4 (v17). Free, ffmpeg. DaVinci: ORLES_v20_kod_fokusz. At Endre's request sharpness only returns by 2:07 (a longer focus slip). At Endre's request a stronger image shake over 0:14-2:07 (the rotor was still visible)."
+   "szoveg": "Endre flagged three problems on the finished film: (1) the helicopter sound must be present from the very start, with a character similar to the clicky sound after ignition, and a strong small explosion at ignition; (2) the rotor does not spin between 0:13 and 2:04; (3) the tree canopy washes out in the fog. Solution: sound: new layers (R14 early rotor, R15 early engine clatter, R16 explosion) on separate tracks in DaVinci; rotor: LTX-2.3 video inpaint with a mask, only the rotor area, 3 runs (after fixing mask position and colour matching); tree: foliage-masked brightness hold. The fog-veil adjustment (1:00-1:23) is next, then the final film. New film: ORLES_current.mp4 (v18). Cost +$0.18, time about 40 minutes (estimated). At Endre's request a tiny camera shake was added over 0:13-2:04 (eased in and out) so the edge of the rotor fix is not visible. Then: (a) a tiny camera shake over the whole frame for 0:13-2:04; (b) an iPhone-style momentary focus slip on the fixed section so the rotor-fix edge is not visible; (c) fog-veil adjustment so the fog does not \"disperse\" between 1:00 and 1:23. New film: ORLES_current.mp4 (v18). Free, ffmpeg. DaVinci: ORLES_v20_kod_fokusz. At Endre's request sharpness only returns by 2:07 (a longer focus slip). At Endre's request a stronger image shake over 0:14-2:07 (the rotor was still visible). At Endre's request the tree and fog were unified to the 4:14 frame level over 1:18-4:14 (new film: v18)."
   }
  ],
  "snittek": [
@@ -2609,14 +2609,19 @@
    "mit": "Fog-veil adjustment, focus slip, shake, DaVinci import (v19-v20), tracker page and GitHub update",
    "perc": 25,
    "megj": "estimated"
+  },
+  {
+   "mit": "Unifying tree and fog over 1:18-4:14 (measurement, foliage matching, re-render, DaVinci import v23, page and GitHub)",
+   "perc": 15,
+   "megj": "estimated"
   }
  ],
  "javitas": {
-  "cim": "Post-fix (v17): sound, rotor, tree canopy",
-  "bevezeto": "After the finished film (v6), Endre flagged three problems and then asked for further refinements. Each was fixed separately and surgically; the rest of the film is untouched. Current film: v17 (top of the page).",
+  "cim": "Post-fix (v18): sound, rotor, tree canopy",
+  "bevezeto": "After the finished film (v6), Endre flagged three problems and then asked for further refinements. Each was fixed separately and surgically; the rest of the film is untouched. Current film: v18 (top of the page).",
   "video": "ORLES_current.mp4",
   "video_eredeti": "ORLES_VEGLEGES_v6.mp4",
-  "video_megj": "The video at the top of the page is the current, fixed version (v17). The original v6 is still available. The final film replaces it when all fixes are done.",
+  "video_megj": "The video at the top of the page is the current, fixed version (v18). The original v6 is still available. The final film replaces it when all fixes are done.",
   "szakaszok": [
    [
     "1. Sound: the helicopter is audible from the very start",
@@ -2638,9 +2643,9 @@
    ],
    [
     "3. Tree canopy: washed out by the fog",
-    "Problem: because of the fog veil the tree canopy brightened and washed out between 0:28 and 2:04. Fix: with a mask (only the dark foliage; background, sky and fog untouched) the foliage brightness was held at the 0:24 level, then eases back into the original hazy brightness between 2:04 and 4:10. Free, ffmpeg.",
-    "kepek/javitas_fa.png",
-    "Frames 28, 48, 70: original on top, fixed below."
+    "Problem: because of the fog veil the tree canopy brightened and washed out. Fix: with a mask (only the foliage; background, sky and fog untouched) the foliage brightness and contrast were measured frame by frame, and the whole 1:18-4:14 stretch was matched to the 4:14 frame (frame 110): mean brightness and contrast match, within 1 unit. Between 0:26 and 1:18 it eases smoothly into the 4:14 level. Free, ffmpeg.",
+    "kepek/javitas_egyseges.png",
+    "Frames 50, 70, 90, 110: previous version on top, unified below."
    ],
    [
     "4. Camera shake to hide the rotor fix",
@@ -2656,9 +2661,15 @@
    ],
    [
     "6. Fog: it must not \"disperse\" between 1:00 and 1:23",
-    "Problem: the fog was thinner over 0:14-0:28 (contrast 42, saturation 18) and only thickened to its steady level (36 / 14) between 0:28 and 2:02, which felt like the fog dispersing. Fix: a cool grey veil was added on the early part (20% over 0:14-0:25, fading to 0% by 2:02), so brightness and contrast stay even throughout. Measured: the tower brightness goes 146 to 154 instead of 132 to 155. Free, ffmpeg.",
+    "Problem: the fog was thinner over 0:14-0:28 and only thickened to its steady level between 0:28 and 2:00, which felt like the fog dispersing. Fix: a cool grey veil, faded out gradually, was added on the early part (24% until 0:24, 0% by 2:00), so brightness and contrast follow the 4:14 frame. Measured: the tower brightness goes 151 to 154 instead of 132 to 155. Free, ffmpeg.",
     "kepek/javitas_kod_fokusz.png",
     "The strip above also shows the effect of the fog fix (even fog)."
+   ],
+   [
+    "7. Unified tree and fog over 1:18-4:14 (the 4:14 frame is the reference)",
+    "At Endre's request the tree foliage and fog veil of the whole 1:18-4:14 stretch were matched to the 4:14 frame so everything is uniform. The cause: my earlier tree fix kept the foliage dark even after 1:18, which is why it was darker and more contrasty over 0:56-3:13 than at 4:14. Measured: foliage mean brightness 65.5 and contrast 16.6-18 across the whole stretch (the 4:14 frame: 65.4 / 17.5).",
+    "kepek/javitas_egyseges.png",
+    "The tree looks the same throughout 1:18-4:14."
    ]
   ]
  }

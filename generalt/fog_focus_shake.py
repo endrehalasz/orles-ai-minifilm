@@ -2,7 +2,7 @@
 # usage: python3 fog_focus_shake.py in.mp4 out.mp4   (needs focus_pull.cmd next to it; frame numbers n/N are film frames)
 import subprocess, sys, os
 inp, out = sys.argv[1:3]; cmd = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'focus_pull.cmd')
-A = "(0.2*clip((50-N)/22,0,1)*clip((N-12)/2,0,1))"        # fog veil strength per frame
+A = "(0.24*clip((48-N)/24,0,1)*clip((N-12)/2,0,1))"        # fog veil strength per frame
 E = "(clip((n-11)/4,0,1)*clip((62-n)/7,0,1))"            # shake envelope: full strength 0:14-2:07, eased in/out
 fc = (f"[0:v]format=gbrp[v];color=c=0xD8E4E6:s=1920x1080:r=24:d=14,format=gbrp[c];"
       f"[v][c]blend=all_expr='A*(1-{A})+B*{A}':shortest=0,sendcmd=f={cmd},gblur=sigma=0.01:steps=2,format=yuv420p,"
