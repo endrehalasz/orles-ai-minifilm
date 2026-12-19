@@ -164,10 +164,10 @@
   },
   {
    "n": "15",
-   "nev": "Post-fix: sound, rotor, tree canopy, fog, focus slip, shake",
-   "all": "folyamatban",
-   "megj": "3 LTX runs + ffmpeg; new film: ORLES_current.mp4 (v18)",
-   "ido_p": 80,
+   "nev": "Post-fix and filmic layer (sound, rotor, tree, fog, focus, shake, grain)",
+   "all": "kesz",
+   "megj": "3 LTX runs + ffmpeg; final film: ORLES_FINAL_v7.mp4",
+   "ido_p": 90,
    "usd": 0.18
   }
  ],
@@ -416,7 +416,12 @@
   {
    "d": "2026-12-19",
    "cim": "Post-fix (v14): sound, rotor, tree",
-   "szoveg": "Endre flagged three problems on the finished film: (1) the helicopter sound must be present from the very start, with a character similar to the clicky sound after ignition, and a strong small explosion at ignition; (2) the rotor does not spin between 0:13 and 2:04; (3) the tree canopy washes out in the fog. Solution: sound: new layers (R14 early rotor, R15 early engine clatter, R16 explosion) on separate tracks in DaVinci; rotor: LTX-2.3 video inpaint with a mask, only the rotor area, 3 runs (after fixing mask position and colour matching); tree: foliage-masked brightness hold. The fog-veil adjustment (1:00-1:23) is next, then the final film. New film: ORLES_current.mp4 (v18). Cost +$0.18, time about 40 minutes (estimated). At Endre's request a tiny camera shake was added over 0:13-2:04 (eased in and out) so the edge of the rotor fix is not visible. Then: (a) a tiny camera shake over the whole frame for 0:13-2:04; (b) an iPhone-style momentary focus slip on the fixed section so the rotor-fix edge is not visible; (c) fog-veil adjustment so the fog does not \"disperse\" between 1:00 and 1:23. New film: ORLES_current.mp4 (v18). Free, ffmpeg. DaVinci: ORLES_v20_kod_fokusz. At Endre's request sharpness only returns by 2:07 (a longer focus slip). At Endre's request a stronger image shake over 0:14-2:07 (the rotor was still visible). At Endre's request the tree and fog were unified to the 4:14 frame level over 1:18-4:14 (new film: v18)."
+   "szoveg": "Endre flagged three problems on the finished film: (1) the helicopter sound must be present from the very start, with a character similar to the clicky sound after ignition, and a strong small explosion at ignition; (2) the rotor does not spin between 0:13 and 2:04; (3) the tree canopy washes out in the fog. Solution: sound: new layers (R14 early rotor, R15 early engine clatter, R16 explosion) on separate tracks in DaVinci; rotor: LTX-2.3 video inpaint with a mask, only the rotor area, 3 runs (after fixing mask position and colour matching); tree: foliage-masked brightness hold. The fog-veil adjustment (1:00-1:23) is next, then the final film. New film: v18 (later replaced by the final v7). Cost +$0.18, time about 40 minutes (estimated). At Endre's request a tiny camera shake was added over 0:13-2:04 (eased in and out) so the edge of the rotor fix is not visible. Then: (a) a tiny camera shake over the whole frame for 0:13-2:04; (b) an iPhone-style momentary focus slip on the fixed section so the rotor-fix edge is not visible; (c) fog-veil adjustment so the fog does not \"disperse\" between 1:00 and 1:23. New film: v18 (later replaced by the final v7). Free, ffmpeg. DaVinci: ORLES_v20_kod_fokusz. At Endre's request sharpness only returns by 2:07 (a longer focus slip). At Endre's request a stronger image shake over 0:14-2:07 (the rotor was still visible). At Endre's request the tree and fog were unified to the 4:14 frame level over 1:18-4:14 (new film: v18)."
+  },
+  {
+   "d": "2026-12-19",
+   "cim": "DONE: final film (v7), with the fixes and the filmic layer",
+   "szoveg": "Endre accepted the post-fixes and asked for a filmic layer for unification. Final film: ORLES_FINAL_v7.mp4 (13.0 s, 1080p, 24 fps, 30 Mbit/s, with the 12+3 sound layers). DaVinci: ORLES_v24_vegleges_filmes (separate audio tracks). Total cost $13.80; the $10 budget was exceeded by $3.80. The time log totals about 175 minutes estimated/measured (post-fix and filmic layer about 90 minutes)."
   }
  ],
  "snittek": [
@@ -2614,14 +2619,19 @@
    "mit": "Unifying tree and fog over 1:18-4:14 (measurement, foliage matching, re-render, DaVinci import v23, page and GitHub)",
    "perc": 15,
    "megj": "estimated"
+  },
+  {
+   "mit": "Filmic layer: test still, tuning, rendering the whole film, bitrate decision, DaVinci import (v24), page and GitHub",
+   "perc": 10,
+   "megj": "estimated"
   }
  ],
  "javitas": {
-  "cim": "Post-fix (v18): sound, rotor, tree canopy",
-  "bevezeto": "After the finished film (v6), Endre flagged three problems and then asked for further refinements. Each was fixed separately and surgically; the rest of the film is untouched. Current film: v18 (top of the page).",
-  "video": "ORLES_current.mp4",
+  "cim": "Post-fix and filmic layer (final v7)",
+  "bevezeto": "After the finished film (v6), Endre flagged three problems and then asked for further refinements. Each was fixed separately and surgically; the rest of the film is untouched. At the end a subtle filmic layer went over the whole film to unify it. Final film: ORLES_FINAL_v7.mp4 (top of the page).",
+  "video": "the current film",
   "video_eredeti": "ORLES_VEGLEGES_v6.mp4",
-  "video_megj": "The video at the top of the page is the current, fixed version (v18). The original v6 is still available. The final film replaces it when all fixes are done.",
+  "video_megj": "",
   "szakaszok": [
    [
     "1. Sound: the helicopter is audible from the very start",
@@ -2670,6 +2680,12 @@
     "At Endre's request the tree foliage and fog veil of the whole 1:18-4:14 stretch were matched to the 4:14 frame so everything is uniform. The cause: my earlier tree fix kept the foliage dark even after 1:18, which is why it was darker and more contrasty over 0:56-3:13 than at 4:14. Measured: foliage mean brightness 65.5 and contrast 16.6-18 across the whole stretch (the 4:14 frame: 65.4 / 17.5).",
     "kepek/javitas_egyseges.png",
     "The tree looks the same throughout 1:18-4:14."
+   ],
+   [
+    "8. Filmic layer over the whole film (unification)",
+    "A subtle filmic layer went over the whole film so the parts from different sources (Kling clips, the LTX-fixed rotor, the veil, the tree matching, the faded last shot) get one common texture and the repair seams are not noticed: (1) 35 mm film grain; (2) a unified grade: slightly lifted blacks, cool bluish shadows, a faint warmth in the highlights; (3) a very faint halation around bright points; (4) a light vignette. Deliberately restrained, barely visible at small size; the effect is in the unification. Because grain is hard to compress, the final export is 30 Mbit/s (instead of the earlier ~9 Mbit/s) so the grain does not turn blocky. Free, ffmpeg (the filter chain: generalt/filmic_layer.txt).",
+    "kepek/javitas_filmes.png",
+    "Street, helicopter, coffee: the fixed film before the filmic layer on top, after below."
    ]
   ]
  }

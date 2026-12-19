@@ -1,0 +1,4 @@
+[0:v]format=gbrp,split=2[a][b];
+[b]lutrgb=r='if(gt(val,205),val,0)':g='if(gt(val,205),val,0)':b='if(gt(val,205),val,0)',gblur=sigma=26,colorchannelmixer=rr=1.0:gg=0.82:bb=0.62[h];
+[a]curves=all='0/0.025 0.5/0.5 1/0.985',colorbalance=bs=0.05:bm=0.02:rh=0.03:bh=-0.025[g];
+[g][h]blend=all_mode=screen:all_opacity=0.22,format=yuv420p,vignette=angle=0.35:mode=backward,noise=c0s=9:c0f=t+u:c1s=2:c1f=t+u:c2s=2:c2f=t+u,format=yuv420p[o]
